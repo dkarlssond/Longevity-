@@ -1,8 +1,12 @@
-# Longevity-appen – Plan v0.3
+# Longevity-appen – Plan v0.4
 
 *Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-14 med dina svar.*
 
 > Appen stödjer vanor och ersätter inte vården. Hälsokollen görs hemifrån och via mobilen, i din takt (se 3.6).
+
+**Ändrat i v0.4:**
+- Ny djupdykning i [HALLBARHET.md](HALLBARHET.md): skelett, balans, rörlighet, grepp och det sociala, plus vad som behövs varje dag, vecka, månad och år.
+- Träningen får balans vid tandborstningen, rörlighet 2 × 5 min i veckan och fyra faser som du själv väljer när du går vidare till (se 3.2).
 
 **Ändrat i v0.3:**
 - Planen följer ditt skiftschema i två veckor: tidig vecka och sen vecka (se 1b).
@@ -151,7 +155,10 @@ Schemat för november följer en rytm på två veckor:
 | Dag | Innehåll | Tid |
 |---|---|---|
 | Styrkedag (3 per vecka, vilka dagar som helst) | Pass A eller B (20 min) + fotrehab (5) + lugn (5) | 30 min |
-| Övriga dagar | Fotrehab (5) + lugn (5–10) + eventuellt rörlighet (10) | 10–25 min |
+| Övriga dagar | Fotrehab (5) + lugn (5–10) + rörlighet (5, två gånger i veckan) | 10–20 min |
+| Varje dag | Balans på ett ben medan du borstar tänderna | 0 extra |
+
+**Skelett, balans och rörlighet:** cykeln belastar inte skelettet, och passen görs liggande eller sittande. Därför finns nu en daglig balansövning, en rörlighetsrutin och fyra träningsfaser. Fas 2 lägger till stående övningar när foten tål det. Du väljer själv när du går vidare till nästa fas. Allt beskrivs i [HALLBARHET.md](HALLBARHET.md).
 
 **Koppla övningarna till det du redan gör**
 - Gör fotrehaben medan kaffet bryggs eller framför tv:n.
@@ -350,6 +357,7 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 - **Sömn:** snitt minst 6 t 45 min, och valpen ute högst 1–2 gånger per natt
 - **Vikt:** 5–6 kg lättare (veckosnitt)
 - **Styrka:** 30 pass
+- **Balans och rörlighet:** balans vid tandborstningen de flesta dagar och rörlighet två gånger i veckan
 - **Mat:** energidrycken är utfasad, köket stängt efter middagen 5 av 7 kvällar och godis en planerad gång i veckan
 - **Lugn:** 5 min eller mer, minst 5 dagar i veckan
 
