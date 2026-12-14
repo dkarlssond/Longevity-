@@ -1,8 +1,13 @@
-# Longevity-appen – Plan v0.5
+# Longevity-appen – Plan v0.6
 
 *Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-14 med dina svar.*
 
 > Appen stödjer vanor och ersätter inte vården. Hälsokollen görs hemifrån och via mobilen, i din takt (se 3.6).
+
+**Ändrat i v0.6:**
+- Tillskott i [TILLSKOTT.md](TILLSKOTT.md) och i appen under Mat → Tillskott: B12 året runt och D-vitamin oktober–april. Omega-3 från alger först efter läkarens ja. Kreatin är valfritt. Jod via jodberikat salt, omega-6 och omega-9 via maten och järn bara efter blodprov (se 3.3).
+- Lugnare design: en sak i taget, detaljer bakom ett tryck och rader i stället för många kort. Idag går från 9 block till 5 (se 2 och 4).
+- Konsekvenserna under "Om du låter bli" i Kunskap visas bara när du själv öppnar dem, och aldrig i Lugnt läge. "Går det att vända?" syns alltid.
 
 **Ändrat i v0.5:**
 - Ny kunskapsbank i [KUNSKAP.md](KUNSKAP.md): varför varje vana fungerar, vad forskningen visar, minsta dos, vad som händer om du låter bli och hur det vänds. 15 områden och 52 studier.
@@ -125,6 +130,7 @@ Schemat för november följer en rytm på två veckor:
 5. **Max 2 minuter loggning per dag.**
 6. **Lugnt läge** döljer alla siffror.
 7. **Ett gott liv, inte bara ett långt.**
+8. **Lugnt och enkelt att se.** En sak i taget, detaljer bakom ett tryck och en rad där ett kort inte behövs. Varje skärm visar det viktigaste först.
 
 ---
 
@@ -279,6 +285,17 @@ Parmesan och Grana Padano görs dessutom med löpe från kalv. Vill ni vara stri
 - vitt bröd och söta flingor
 - ultraprocessade färdigrätter
 
+**Tillskott** (allt med källor i [TILLSKOTT.md](TILLSKOTT.md))
+
+| Grupp | Vad | Dos |
+|---|---|---|
+| Ta varje dag | B12 | 50–100 µg till frukosten |
+| Ta varje dag | D-vitamin, oktober–april | 10–20 µg (400–800 IE) |
+| Fråga läkaren först | Omega-3 från alger | 250–500 mg EPA + DHA |
+| Valfritt | Kreatin | 3–5 g monohydrat; vågen kan visa ungefär 1 kg mer i vatten |
+| Via maten i stället | Jod, omega-6 och omega-9 | Jodberikat salt; nötter, frön och rapsolja. Hoppa över kapslar med omega-3-6-9 |
+| Bara efter blodprov | Järn | Inget tillskott utan påvisad brist. C-vitamin till baljväxterna hjälper upptaget |
+
 ### 3.4 Vikt
 - **Delmål 1:** 86 kg, ca 20 veckor
 - **Delmål 2:** 80 kg
@@ -311,6 +328,7 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
    - vilken pulsgräns som gäller och om styrketräning är okej
    - energidrycken
    - snarkningen. Nämn hjärtfelet.
+   - om omega-3 från alger är okej med ditt hjärtfel, och berätta vilka tillskott du tar
 5. **Ångesten:** KBT finns digitalt, via 1177 eller via en digital vårdgivare.
 
 ### 3.7 Säkerhet
@@ -321,11 +339,16 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 ## 4. Appen
 
 ### Flikarna
-1. **Idag:** dagens checklista i tre block, ringen som visar när du har gjort bra nog, snabbloggning (sömn, vikt, humör, ångest och energi) och SOS-knappen
-2. **Träna:** passen A och B med loggning, förslag på när du ska öka och fotrehab
-3. **Mat:** dagens mål, vad du ska äta mer och mindre av, sötsugs-SOS, logg över suget och receptbanken med era favoritrecept och 5 recept att testa
+1. **Idag:** fem lugna block: en rad om dagen och sängtiden, en SOS-rad, dagens checklista (Morgon, Dag och Kväll som går att fälla ihop), snabbloggning och sheets för detaljerna
+2. **Träna:** passen A och B med loggning, förslag på när du ska öka, fotrehab, rörlighet och balans. Varje övning har "Så gör du" med kroppskarta, video, steg, andning och vanliga misstag
+3. **Mat:** dagens mål, vad du ska äta mer och mindre av, sötsugs-SOS, receptbanken med era favoritrecept och 5 recept att testa, och Tillskott
 4. **Lugn:** andning 4–6, fysiologisk suck, ångest-SOS, Nattläge för valpturerna, kvällsrutin och 3 bra saker
-5. **Framsteg:** vikt (snitt för 7 dagar), sömn, veckosammanfattning, styrka och checklistan Hälsokoll
+5. **Framsteg:** veckans ringar, vikt (snitt för 7 dagar), sömn, styrka och checklistan Min hälsokoll
+
+**Utan egen flik:**
+- **Kunskap:** boken uppe till höger. Varför varje vana fungerar, med studierna (se [KUNSKAP.md](KUNSKAP.md))
+- **Övningarna:** alla 30 guider samlade (se [OVNINGAR.md](OVNINGAR.md))
+- **Tillskott:** under Mat (se [TILLSKOTT.md](TILLSKOTT.md))
 
 ---
 

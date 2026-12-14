@@ -1,4 +1,4 @@
-/** Every study the knowledge bank and the exercise guides cite. Links go to the study page in Consensus. */
+/** Every study the knowledge bank, the exercise guides and the supplements page cite. Links go to the study page in Consensus. */
 
 export interface Source {
   title: string;
@@ -422,6 +422,216 @@ export const SOURCES = {
     year: 2023,
     journal: "Nature Human Behaviour",
     url: c("97d486ee-f6b6-4747-b7da-f9c2b5af5cc7"),
+  },
+
+  // Tillskott: B12
+  gilsing2010: {
+    title:
+      "Serum concentrations of vitamin B12 and folate in British male omnivores, vegetarians and vegans: results from a cross-sectional analysis of the EPIC-Oxford cohort study",
+    authors: "Gilsing m.fl.",
+    year: 2010,
+    journal: "European Journal of Clinical Nutrition",
+    url: c("17c91757-3eb1-481d-91f9-0dc2ad4b605f"),
+  },
+  pawlak2013: {
+    title:
+      "How prevalent is vitamin B12 deficiency among vegetarians?",
+    authors: "Pawlak m.fl.",
+    year: 2013,
+    journal: "Nutrition Reviews",
+    url: c("edeb0215-ea4a-480d-86a5-da696fe6b92b"),
+  },
+  fernandes2024: {
+    title:
+      "Exploring Vitamin B12 Supplementation in the Vegan Population: A Scoping Review of the Evidence",
+    authors: "Fernandes m.fl.",
+    year: 2024,
+    journal: "Nutrients",
+    url: c("2c6d2aa6-5a37-476a-b1d0-cff2b900620e"),
+  },
+  neufingerl2021: {
+    title:
+      "Nutrient Intake and Status in Adults Consuming Plant-Based Diets Compared to Meat-Eaters: A Systematic Review",
+    authors: "Neufingerl m.fl.",
+    year: 2021,
+    journal: "Nutrients",
+    url: c("6c82e389-9ea6-4bd0-9657-bd1f62f661f1"),
+  },
+
+  // Tillskott: D-vitamin
+  klingberg2015: {
+    title:
+      "Seasonal variations in serum 25-hydroxy vitamin D levels in a Swedish cohort",
+    authors: "Klingberg m.fl.",
+    year: 2015,
+    journal: "Endocrine",
+    url: c("f8346e0d-aabf-41c2-aefb-bf596e05108b"),
+  },
+  nalsen2020: {
+    title:
+      "Vitamin D status in children and adults in Sweden: dietary intake and 25-hydroxyvitamin D concentrations in children aged 10–12 years and adults aged 18–80 years",
+    authors: "Nälsén m.fl.",
+    year: 2020,
+    journal: "Journal of Nutritional Science",
+    url: c("8d02e383-7771-4877-921b-01574576dda9"),
+  },
+  zhang2019: {
+    title:
+      "Association between vitamin D supplementation and mortality: systematic review and meta-analysis",
+    authors: "Zhang m.fl.",
+    year: 2019,
+    journal: "BMJ",
+    url: c("2872b748-7c9c-458e-aedc-9b17605f3e25"),
+  },
+  bouillon2023: {
+    title:
+      "Health Effects of Vitamin D Supplementation: Lessons Learned From Randomized Controlled Trials and Mendelian Randomization Studies",
+    authors: "Bouillon m.fl.",
+    year: 2023,
+    journal: "Journal of Bone and Mineral Research",
+    url: c("32757a32-1d1f-4633-8e3a-bd049640e9f7"),
+  },
+
+  // Tillskott: Omega-3, 6 och 9
+  khan2021: {
+    title:
+      "Effect of omega-3 fatty acids on cardiovascular outcomes: A systematic review and meta-analysis",
+    authors: "Khan m.fl.",
+    year: 2021,
+    journal: "EClinicalMedicine",
+    url: c("1ce7d90b-9ce0-4128-a2d4-79f1babd78c5"),
+  },
+  gencer2021: {
+    title:
+      "Effect of Long-Term Marine ɷ-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis",
+    authors: "Gencer m.fl.",
+    year: 2021,
+    journal: "Circulation",
+    url: c("a5829186-6158-44f9-871d-ca212cb0729b"),
+  },
+  abuknesha2026: {
+    title:
+      "Effects of omega-3 fatty acid treatment on risk for atrial fibrillation: an updated meta-analysis of 34 trials including 114,326 individuals",
+    authors: "Abuknesha m.fl.",
+    year: 2026,
+    journal: "Circulation: Arrhythmia and Electrophysiology",
+    url: c("df645adb-6dd7-4f20-916c-ad1164ffbf10"),
+  },
+  okeefe2024: {
+    title:
+      "Omega-3 and Risk of atrial fibrillation: Vagally-mediated double-edged sword",
+    authors: "O'Keefe m.fl.",
+    year: 2024,
+    journal: "Progress in Cardiovascular Diseases",
+    url: c("3aa98589-dcfd-4bfb-b883-c70d771b3f62"),
+  },
+  mazidi2021: {
+    title:
+      "Omega-6 fatty acids and the Risk of Cardiovascular Disease: Insights from a Systematic Review and Meta-Analysis of Randomized Controlled Trials and a Mendelian Randomization Study",
+    authors: "Mazidi m.fl.",
+    year: 2021,
+    journal: "Archives of Medical Science",
+    url: c("372d2ba9-542e-41e3-9d47-a1f903ac40e6"),
+  },
+  maki2018: {
+    title:
+      "ω-6 Polyunsaturated Fatty Acids and Cardiometabolic Health: Current Evidence, Controversies, and Research Gaps",
+    authors: "Maki m.fl.",
+    year: 2018,
+    journal: "Advances in Nutrition",
+    url: c("3a02b9d9-259b-450f-bb75-12c8e36548c7"),
+  },
+
+  // Tillskott: Kreatin
+  wang2026: {
+    title:
+      "Resistance training combined with creatine supplementation: a three-level meta-analysis of multidimensional outcomes from strength enhancement to body composition remodeling",
+    authors: "Wang m.fl.",
+    year: 2026,
+    journal: "Journal of the International Society of Sports Nutrition",
+    url: c("5fe6ca8c-c89b-4227-bef6-f4fa624b1aaf"),
+  },
+  desai2024: {
+    title:
+      "The Effect of Creatine Supplementation on Resistance Training–Based Changes to Body Composition: A Systematic Review and Meta-analysis",
+    authors: "Desai m.fl.",
+    year: 2024,
+    journal: "The Journal of Strength and Conditioning Research",
+    url: c("e70b8da2-90e2-40c5-9661-c73a5c91e812"),
+  },
+  kaviani2020: {
+    title:
+      "Benefits of Creatine Supplementation for Vegetarians Compared to Omnivorous Athletes: A Systematic Review",
+    authors: "Kaviani m.fl.",
+    year: 2020,
+    journal: "International Journal of Environmental Research and Public Health",
+    url: c("319161c3-d4ce-4014-bd7d-08d87a370c95"),
+  },
+  pashayee2024: {
+    title:
+      "Creatine supplementation protocols with or without training interventions on body composition: a GRADE-assessed systematic review and dose-response meta-analysis",
+    authors: "Pashayee-Khamene m.fl.",
+    year: 2024,
+    journal: "Journal of the International Society of Sports Nutrition",
+    url: c("eb21d6e1-19e2-4267-9ae1-3c72d3e7b2f9"),
+  },
+  balestrino2019: {
+    title:
+      "Beyond sports: Efficacy and safety of creatine supplementation in pathological or paraphysiological conditions of brain and muscle",
+    authors: "Balestrino m.fl.",
+    year: 2019,
+    journal: "Medicinal Research Reviews",
+    url: c("cf6023d4-0434-48cd-9052-eca738acb43b"),
+  },
+  sandkuhler2023: {
+    title:
+      "The effects of creatine supplementation on cognitive performance—a randomised controlled study",
+    authors: "Sandkühler m.fl.",
+    year: 2023,
+    journal: "BMC Medicine",
+    url: c("d24192ec-4f25-4922-ad34-a8bb3be80b3f"),
+  },
+
+  // Tillskott: Jod och järn
+  eveleigh2023: {
+    title:
+      "Systematic review and meta-analysis of iodine nutrition in modern vegan and vegetarian diets",
+    authors: "Eveleigh m.fl.",
+    year: 2023,
+    journal: "British Journal of Nutrition",
+    url: c("4cc3249c-c088-4b95-810d-fd1677aaf031"),
+  },
+  groufh2020: {
+    title:
+      "Vegans, Vegetarians and Pescatarians Are at Risk of Iodine Deficiency in Norway",
+    authors: "Groufh-Jacobsen m.fl.",
+    year: 2020,
+    journal: "Nutrients",
+    url: c("5a7e7c91-dbe8-4de8-813d-d9e2541fc906"),
+  },
+  croce2025: {
+    title:
+      "Modern challenges of iodine nutrition: vegan and vegetarian diets",
+    authors: "Croce m.fl.",
+    year: 2025,
+    journal: "Frontiers in Endocrinology",
+    url: c("7f6f7d21-f86c-482a-8ab7-5f67ee3939dc"),
+  },
+  haider2017: {
+    title:
+      "The effect of vegetarian diets on iron status in adults: A systematic review and meta-analysis",
+    authors: "Haider m.fl.",
+    year: 2017,
+    journal: "Critical Reviews in Food Science and Nutrition",
+    url: c("90bb9140-719d-4682-afdb-52b4ee550515"),
+  },
+  slywitch2021: {
+    title:
+      "Iron Deficiency in Vegetarian and Omnivorous Individuals: Analysis of 1340 Individuals",
+    authors: "Slywitch m.fl.",
+    year: 2021,
+    journal: "Nutrients",
+    url: c("9b048e73-4350-4b01-823b-e60b1cb4d344"),
   },
 } satisfies Record<string, Source>;
 

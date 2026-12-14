@@ -1,5 +1,5 @@
 /**
- * Kontrollerar innehållet i content/ och skriver docs/KUNSKAP.md och docs/OVNINGAR.md.
+ * Kontrollerar innehållet i content/ och skriver docs/KUNSKAP.md, docs/OVNINGAR.md och docs/TILLSKOTT.md.
  * Kör: bash scripts/build-docs.sh
  */
 import { writeFileSync } from "node:fs";
@@ -29,6 +29,13 @@ import {
   routineStepGuide,
   videoUrl,
 } from "../content/exercise-guides";
+import {
+  supplementGroups,
+  supplements,
+  supplementsDoctorNote,
+  supplementsIntro,
+  supplementsForMonth,
+} from "../content/supplements";
 
 const root = process.cwd();
 const problems: string[] = [];
@@ -63,10 +70,19 @@ for (const g of exerciseGuides) {
   if (g.primary.length === 0) problems.push(`${g.id}: saknar muskler`);
 }
 for (const id of Object.values(checklistPillar)) if (!pillarIds.has(id)) problems.push(`Checklista → okänd ${id}`);
+if (new Set(supplements.map((s) => s.id)).size !== supplements.length) problems.push("Dubbla tillskotts-id");
+for (const s of supplements) {
+  if (s.evidence.length === 0) problems.push(`${s.id}: saknar evidens`);
+  if (!supplementGroups.includes(s.group)) problems.push(`${s.id}: okänd grupp`);
+  if (s.months?.some((m) => m < 1 || m > 12)) problems.push(`${s.id}: ogiltig månad`);
+}
+if (supplementsForMonth(["b12", "d"], 7).map((s) => s.id).join() !== "b12") problems.push("D-vitamin ska inte visas i juli");
+if (supplementsForMonth(["b12", "d", "jod"], 1).map((s) => s.id).join() !== "b12,d") problems.push("Fel tillskott i januari");
 const unused = (Object.keys(SOURCES) as SourceId[]).filter(
   (id) =>
     !pillars.some((p) => pillarSources(p).includes(id)) &&
     !exerciseGuides.some((g) => g.sources.includes(id)) &&
+    !supplements.some((x) => x.evidence.some((e) => e.sources.includes(id))) &&
     !systemLoop.sources.includes(id) &&
     !badDaySources.includes(id) &&
     !caffeineTimelineSources.includes(id),
@@ -321,8 +337,66 @@ o.push("");
 o.push(refList());
 o.push("");
 
+// ── TILLSKOTT.md ──
+const ovningarCount = order.length;
+order.length = 0;
+const t: string[] = [];
+t.push("# Tillskott: vad du ska ta och varför");
+t.push("");
+t.push("*För Daniel, 2026-12-14. Samma innehåll finns i appen under Mat → Tillskott. Källfilen är [content/supplements.ts](../content/supplements.ts).*");
+t.push("");
+t.push(`> ${supplementsIntro}`);
+t.push("");
+t.push("## Översikt");
+t.push("");
+t.push("| | Dos | När |");
+t.push("|---|---|---|");
+for (const group of supplementGroups) {
+  t.push(`| **${group}** | | |`);
+  for (const s of supplements.filter((x) => x.group === group)) t.push(`| [${s.name}](#${s.id}) | ${s.dose} | ${s.when} |`);
+}
+t.push("");
+t.push(`**Läkaren och blodprovet:** ${supplementsDoctorNote}`);
+t.push("");
+for (const group of supplementGroups) {
+  t.push("---");
+  t.push("");
+  t.push(`# ${group}`);
+  t.push("");
+  for (const s of supplements.filter((x) => x.group === group)) {
+    t.push(`<a id="${s.id}"></a>`);
+    t.push("");
+    t.push(`## ${s.name}`);
+    t.push("");
+    t.push(`**${s.dose}** · ${s.when}`);
+    t.push("");
+    t.push(`**Kort:** ${s.short}`);
+    t.push("");
+    t.push(`**Varför:** ${s.why}`);
+    t.push("");
+    t.push("| Stöd | Vad studierna visar |");
+    t.push("|---|---|");
+    for (const e of s.evidence) t.push(`| ${dots(e.strength)} | ${e.text} ${ref(e.sources)} |`);
+    t.push("");
+    if (s.caution) {
+      t.push(`**Tänk på:** ${s.caution}`);
+      t.push("");
+    }
+    t.push(`**I praktiken:** ${s.practical}`);
+    t.push("");
+  }
+}
+t.push("---");
+t.push("");
+t.push("## Källor");
+t.push("");
+t.push(refList());
+t.push("");
+
 writeFileSync(join(root, "docs", "KUNSKAP.md"), k.join("\n"));
 writeFileSync(join(root, "docs", "OVNINGAR.md"), o.join("\n"));
+writeFileSync(join(root, "docs", "TILLSKOTT.md"), t.join("\n"));
 console.log(
-  `OK: ${pillars.length} områden, ${exerciseGuides.length} guider, ${kunskapOrder.length} + ${order.length} källor citerade.`,
+  `OK: ${pillars.length} områden, ${exerciseGuides.length} guider, ${supplements.length} tillskott, ` +
+    `${kunskapOrder.length} + ${ovningarCount} + ${order.length} källor citerade.`,
 );
