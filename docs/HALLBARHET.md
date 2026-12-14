@@ -175,6 +175,8 @@ Allt nedan följer samma regler som i dag:
 
 ## 6. Förslag till appen (nästa runda i Lovable)
 
+*Status: skickat till Lovable den 14 december 2026 som runda 6. Bygget pågår.*
+
 1. **Dagens checklista:** lägg till "Balans vid tandborstningen", som inte tar någon extra tid, och "Mellanrumsborste".
 2. **Rörlighet 5 min:** en guidad rutin med timer, 6 övningar och en enkel bild eller text för varje. Räknas mot målet 2 gånger i veckan.
 3. **Träningsfas i Träna:** Fas 1–4 som du väljer själv. Fas 2 ger pass A2 och B2 med stående övningar. Fas 3 och 4 visar en påminnelse om att prata med läkaren först.
