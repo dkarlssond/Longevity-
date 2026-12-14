@@ -351,16 +351,6 @@ export const pillars: Pillar[] = [
     ],
     dose: "Cirka 0,5 kg i veckan, och följ snittet för 7 dagar som i planen. I studierna kom effekterna redan vid 4–5 kg.",
     you: "Delmål 1 (86 kg) innebär mer viktnedgång än de 4–5 kg som gav effekt i studierna. Snarkningen tar du upp vid läkarbesöket.",
-    iconArray: {
-      title: "Av 100 personer med förhöjt blodsocker: så många fick diabetes på 4 år",
-      of: 100,
-      groups: [
-        { label: "Utan hjälp", count: 23 },
-        { label: "Med livsstilshjälp, cirka 4 kg lättare", count: 11 },
-      ],
-      caption: "12 av 100 slapp diabetes tack vare förändringen.",
-      sources: ["tuomilehto2001"],
-    },
     ifNot: [
       {
         when: "År",
@@ -373,6 +363,16 @@ export const pillars: Pillar[] = [
         sources: ["abusalman2020"],
       },
     ],
+    ifNotArray: {
+      title: "Av 100 personer med förhöjt blodsocker: så många fick diabetes på 4 år",
+      of: 100,
+      groups: [
+        { label: "Utan hjälp", count: 23 },
+        { label: "Med livsstilshjälp, cirka 4 kg lättare", count: 11 },
+      ],
+      caption: "12 av 100 slapp diabetes tack vare förändringen.",
+      sources: ["tuomilehto2001"],
+    },
     reversible:
       "Ja. Det här är det starkaste beviset i hela kunskapsbanken: små förändringar gav stor effekt, och effekten höll i över 20 år.",
     related: ["socker", "somn", "fiber"],

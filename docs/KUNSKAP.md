@@ -278,15 +278,6 @@ Mindre tryck runt halsen ger mindre snarkning
 | ●●● | Varje kilo viktnedgång sänkte blodtrycket med ungefär 1 mmHg. Vid mer än 5 kg sjönk det övre trycket med i snitt cirka 6–7 mmHg. [5] |
 | ●●○ | Hos personer med sömnapné hängde 20 % lägre BMI ihop med drygt hälften färre andningsuppehåll per natt. [6] |
 
-**Av 100 personer med förhöjt blodsocker: så många fick diabetes på 4 år** [18]
-
-| | | |
-|---|---|---|
-| Utan hjälp | `●●●●●●●●●● ●●●●●●●●●● ●●●○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○` | **23 av 100** |
-| Med livsstilshjälp, cirka 4 kg lättare | `●●●●●●●●●● ●○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○` | **11 av 100** |
-
-*12 av 100 slapp diabetes tack vare förändringen.*
-
 **Minsta dos:** Cirka 0,5 kg i veckan, och följ snittet för 7 dagar som i planen. I studierna kom effekterna redan vid 4–5 kg.
 
 **Du:** Delmål 1 (86 kg) innebär mer viktnedgång än de 4–5 kg som gav effekt i studierna. Snarkningen tar du upp vid läkarbesöket.
@@ -299,6 +290,15 @@ Mindre tryck runt halsen ger mindre snarkning
 |---|---|
 | År | I den finska studien fick 23 av 100 diabetes inom 4 år i gruppen som inte fick hjälp. Med diabetes i släkten är vikten runt midjan den faktor du själv påverkar mest. [18] |
 | År | Obehandlad sömnapné hänger ihop med högt blodtryck och hjärt-kärlsjukdom. Därför är snarkningen värd att ta upp med läkaren. Undersökningen görs ofta hemma, medan du sover. [21] |
+
+**Av 100 personer med förhöjt blodsocker: så många fick diabetes på 4 år** [18]
+
+| | | |
+|---|---|---|
+| Utan hjälp | `●●●●●●●●●● ●●●●●●●●●● ●●●○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○` | **23 av 100** |
+| Med livsstilshjälp, cirka 4 kg lättare | `●●●●●●●●●● ●○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○ ○○○○○○○○○○` | **11 av 100** |
+
+*12 av 100 slapp diabetes tack vare förändringen.*
 
 **Går det att vända?** Ja. Det här är det starkaste beviset i hela kunskapsbanken: små förändringar gav stor effekt, och effekten höll i över 20 år.
 
