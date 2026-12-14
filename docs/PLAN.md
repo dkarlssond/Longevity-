@@ -5,6 +5,7 @@
 > Appen stödjer vanor och ersätter inte vården. Hälsokollen görs hemifrån och via mobilen, i din takt (se 3.6).
 
 **Ändrat i v0.3:**
+- Planen följer ditt skiftschema i två veckor: tidig vecka och sen vecka (se 1b).
 - Hälsokollen kan göras hemifrån eller digitalt i stället för på vårdcentralen.
 - Du tar alla valpturer själv. Sömnplanen satsar därför på mer tid i sängen.
 - Mejeri är bekräftat.
@@ -50,6 +51,45 @@
 
 ---
 
+## 1b. Din vecka: skiftschemat
+Schemat för november följer en rytm på två veckor:
+
+| | Mån | Tis | Ons | Tor | Fre | Lör | Sön |
+|---|---|---|---|---|---|---|---|
+| **Tidig vecka** | ledig | 07–15/16 | 07–15/16 | 10–18 | 07–15/16 | ledig | ledig |
+| **Sen vecka** | 12–20:10 | 12–20:10 (ibland till 23) | 12–20:10 (ibland till 23) | ledig | 12–20:10 | 07:10–16 | 09:45–16/19 |
+
+**Så påverkar det planen:**
+- **Sen vecka är tung.** Du jobbar sex dagar, och mellan fredag kväll och lördag morgon är det bara ca 11 timmar. Där sänker vi kraven: målet är 2 styrkepass i stället för 3, och det är fortfarande full pott.
+- **Fredag 20:10 följt av lördag 07:10 är veckans kortaste natt.**
+  - Gå direkt hem, gör sista valpturen och lägg dig.
+  - Ta en tupplur på 20 minuter på lördagen efter passet, före kl. 16.
+- **Pass på 12–23** följs av ett pass som börjar kl. 12. Gå upp senare de morgnarna. Det är bättre att flytta väckningen än att ta bort sömn.
+- **Koffein:** inget koffein senare än 8 timmar före sängtid, i stället för en fast tid. På en sen vecka blir gränsen ungefär 15:30. På en tidig vecka blir den ungefär 14:00.
+
+**Styrkepassen läggs efter skiftet**
+
+| Dagstyp | När passar ett 20-minuterspass? |
+|---|---|
+| Ledig dag | När som helst |
+| Sent pass (börjar 11–13) | På förmiddagen före jobbet, t.ex. kl. 9:30 |
+| Tidigt pass (07–15/16) | Efter jobbet, före middagen |
+| Lördag och söndag på en sen vecka, och dagen efter ett pass till 23 | Bara fotrehab och lugn, vila från styrka |
+
+**Maten läggs också efter skiftet**
+- **Sent pass:**
+  - Ät lunch hemma före jobbet.
+  - Ta med 2 matlådor, en för middagen på jobbet.
+  - Planera ett kvällsmål till när du kommer hem, till exempel kvarg och bär. Kommer du hem hungrig kl. 20:40 är risken för godis störst.
+- **Tidigt pass:**
+  - Gör frukosten kvällen innan, till exempel overnight oats med kvarg.
+  - Ät mellanmålet innan du cyklar hem, så att du inte kommer hem hungrig och småäter medan du lagar mat.
+- **Lediga dagar:** laga stora omgångar i slow cookern till veckans matlådor.
+
+**I appen:** Du lägger in veckans pass med ett tryck, med mallarna Tidig vecka och Sen vecka. Appen anpassar sedan sängtid, väckning, koffeingräns, förslag på träningstid och matråd efter dagens pass.
+
+---
+
 ## 2. Grundprincip: appen ska lugna, inte oroa
 1. **Gör i stället för att grubbla.** Appen visar vad du ska göra i dag, inte risker.
 2. **Trender i stället för dagsvärden.** Vikten visas som snitt för 7 dagar och sömnen som snitt för veckan.
@@ -66,7 +106,7 @@
 ### 3.1 Sömn
 **Mål:** snitt minst 6 t 45 min under valpfasen, därefter 7 t eller mer.
 
-- **Fast uppstigningstid** varje dag (±30 min). Det enskilt viktigaste när sömnen är oregelbunden.
+- **Så jämn uppstigningstid som skiften tillåter.** Det går inte att ha en helt fast tid när du jobbar skift. Sikta därför på samma väckningstid inom varje veckotyp (se 1b).
 - **Sängtid:** uppstigning minus 7,5 t.
 - **Det viktigaste för dig är tiden i sängen.** Du somnar om på 3 minuter, så valpturerna är inte det stora problemet. Att du somnar så snabbt är dessutom ett vanligt tecken på att kroppen har en sömnskuld. Du sover 5 t 48 min, så det du behöver mest är fler timmar i sängen.
   - **Under valpfasen: sikta på 8 timmar i sängen.** Turerna tar ungefär 30–45 min per natt, så då blir det ungefär 7 timmar sömn.
@@ -77,7 +117,7 @@
   - **Logga turerna i Nattläget.** Tryck på "Valpen ute nu", så föreslår appen när du kan vänta lite längre.
   - **Gör turen kort och tråkig:** svagt ljus och ingen mobil förutom Nattläget.
 - **Snarkning:** Ta upp det vid ett digitalt läkarbesök och **nämn hjärtfelet.** Snarkning tillsammans med ett hjärtfel brukar tas på större allvar än snarkning ensam. Sömnapné är vanligt och går att behandla. Viktnedgång minskar dessutom ofta snarkningen.
-- **Koffein:** inget efter kl. 14 (se 3.3 om energidrycken).
+- **Koffein:** inget senare än 8 timmar före sängtid. Appen räknar ut tiden utifrån dagens pass (se 3.3 om energidrycken).
 - **Kvällsrutin:** skärmarna ner 30 min innan sömn, dämpat ljus och lugnt innehåll sista timmen.
 
 ### 3.2 Träning: max 30 min per dag
@@ -181,8 +221,8 @@ Receptbanken i appen bygger vi i fas 2, med protein per portion.
 **Energidrycken (sockerfri)**
 - **Bra att den är sockerfri.** Det som spelar roll är koffeinet och andra stimulerande ämnen. De kan påverka hjärtrytmen och sömnen.
 - **Fasa ut den i steg, och fråga läkaren vid det digitala besöket.**
-  1. Drick den före kl. 14.
-  2. Byt den mot en kopp kaffe före kl. 14.
+  1. Drick den före dagens koffeingräns, som är 8 timmar före sängtid.
+  2. Byt den mot en kopp kaffe före koffeingränsen.
   3. Byt till kolsyrat vatten eller te.
 
 **Godis (ditt beroende)**
@@ -290,9 +330,10 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 ---
 
 ## 7. Öppna frågor
-1. **Bilden på ditt schema** har inte kommit fram. Skicka den igen, eller skriv ungefär hur en vanlig dag ser ut (väckning, jobb, stall, middag, sängtid).
+1. **Stall och hundar:** När på dagen sköter du hästarna, morgon eller kväll? Det avgör var styrkepasset passar bäst på tidiga dagar.
 
 **Besvarat:**
+- Skiftschemat: tidig vecka och sen vecka (se 1b).
 - Du äter mejeri.
 - Du har en Pixel Watch 2.
 - Energidrycken är sockerfri.
