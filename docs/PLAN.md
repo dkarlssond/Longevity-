@@ -211,15 +211,24 @@ I de flesta regioner kan du boka en fysioterapeut direkt, utan remiss.
 - halloumi (i måttliga mängder)
 - nötter och frön
 
-**Slow cooker-rätter för matlådor**, 4–6 portioner som kan stå medan du är i stallet:
-- chili sin carne med sojafärs och svarta bönor
-- röd linsdal med spenat
-- kikärtscurry
-- vit bönsoppa med grönkål
-- gryta med sojabitar och rotfrukter
-- paneer tikka masala
+**Receptbanken i appen** bygger på era egna favoritrecept, inlagda precis som de står i "Våra favoritrecept". Ni har fokus på råvaror och antiinflammatoriskt, och ni kan redigera, ta bort och lägga till recept.
 
-Receptbanken i appen bygger vi i fas 2, med protein per portion.
+**5 recept att testa** fyller luckorna i samlingen. Ni tar bort dem eller flyttar dem till favoriterna:
+
+| Recept | Varför | Protein/portion |
+|---|---|---|
+| Overnight oats med kvarg, bär och chia | Proteinrik frukost som görs kvällen innan, bra inför tidiga pass | ca 35 g |
+| Slow cooker-tikka masala med kikärtor, linser och paneer | Står och puttrar medan du är i stallet, ger 4 matlådor | ca 28 g |
+| Grönkålsbowl med belugalinser, rostad blomkål och tahini-citron | Kall matlåda som håller i 3–4 dagar | ca 28 g |
+| Krämig vit bönsoppa med grönkål och halloumikrutonger | Slow cooker, blir krämig utan grädde | ca 25 g |
+| Chokladkvarg med hallon | Kvällsmål efter sena pass och när sötsuget kommer | ca 25 g |
+
+**Att tänka på om ni undviker ägg helt:** Några av favoritrecepten innehåller ägg utan att det syns direkt. Det gäller äggnudlarna i Kung Pao, de flesta briochebröd och majonnäsen i hamburgerdressingen. Äggfria alternativ:
+- risnudlar eller udon
+- hamburgerbröd utan ägg
+- äggfri majonnäs
+
+Parmesan och Grana Padano görs dessutom med löpe från kalv. Vill ni vara strikt vegetariska finns vällagrad hårdost som är märkt vegetarisk.
 
 **Näringsämnen att hålla koll på som vegetarian:**
 - **B12 och järn (ferritin):** ta med dem i blodprovet.
@@ -301,7 +310,7 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 ### Flikarna
 1. **Idag:** dagens checklista i tre block, ringen som visar när du har gjort bra nog, snabbloggning (sömn, vikt, humör, ångest och energi) och SOS-knappen
 2. **Träna:** passen A och B med loggning, förslag på när du ska öka och fotrehab
-3. **Mat:** dagens mål, vad du ska äta mer och mindre av, sötsugs-SOS och logg över suget. Receptbanken kommer i fas 2.
+3. **Mat:** dagens mål, vad du ska äta mer och mindre av, sötsugs-SOS, logg över suget och receptbanken med era favoritrecept och 5 recept att testa
 4. **Lugn:** andning 4–6, fysiologisk suck, ångest-SOS, Nattläge för valpturerna, kvällsrutin och 3 bra saker
 5. **Framsteg:** vikt (snitt för 7 dagar), sömn, veckosammanfattning, styrka och checklistan Hälsokoll
 
@@ -333,7 +342,7 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 |---|---|---|
 | **0: Start** | När du hinner | Läs Journalen på 1177, köp en blodtrycksmätare, sikta på 8 timmar i sängen, köp eventuellt en 16 kg-kettlebell |
 | **1: Första version** | Nu | Idag, Lugn (med Nattläge och SOS), Träna, en första version av Mat och Framsteg med Hälsokoll |
-| **2: Hela vardagen** | Vecka 2–4 | Lovable Cloud med synk, receptbank och veckomeny för slow cooker med inköpslista, KBT-moduler, pulsgränsen från läkaren |
+| **2: Hela vardagen** | Vecka 2–4 | Lovable Cloud med synk, veckomeny med inköpslista från receptbanken, KBT-moduler, pulsgränsen från läkaren |
 | **3: Smart** | Vecka 5 och framåt | AI-coach (Claude), veckorapport, påminnelser, eventuellt data från klockan |
 
 ### Mål för de första 12 veckorna (till mitten av mars 2027)
