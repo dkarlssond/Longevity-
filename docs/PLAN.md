@@ -1,8 +1,14 @@
-# Longevity-appen – Plan v0.4
+# Longevity-appen – Plan v0.5
 
 *Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-14 med dina svar.*
 
 > Appen stödjer vanor och ersätter inte vården. Hälsokollen görs hemifrån och via mobilen, i din takt (se 3.6).
+
+**Ändrat i v0.5:**
+- Ny kunskapsbank i [KUNSKAP.md](KUNSKAP.md): varför varje vana fungerar, vad forskningen visar, minsta dos, vad som händer om du låter bli och hur det vänds. 15 områden och 52 studier.
+- Nya övningsguider i [OVNINGAR.md](OVNINGAR.md): steg, andning, vanliga misstag, muskler och varför, för alla 30 övningar i passen, fotrehaben, rörligheten och balansen.
+- Koffein: en stor energidryck bör drickas på förmiddagen. Forskningen säger minst 13 timmar före sängdags för en stor dos (se KUNSKAP.md, Koffein).
+- Innehållet ligger i [content/](../content/) och byggs in i appen som Kunskap och "Så gör du".
 
 **Ändrat i v0.4:**
 - Ny djupdykning i [HALLBARHET.md](HALLBARHET.md): skelett, balans, rörlighet, grepp och det sociala, plus vad som behövs varje dag, vecka, månad och år.
