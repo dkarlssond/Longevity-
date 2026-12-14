@@ -1,15 +1,21 @@
-# Longevity-appen – Plan v0.2
+# Longevity-appen – Plan v0.3
 
 *Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-14 med dina svar.*
 
-> Appen stödjer vanor och ersätter inte vården. Gör ett besök på vårdcentralen som startpunkt (se 3.6).
+> Appen stödjer vanor och ersätter inte vården. Hälsokollen görs hemifrån och via mobilen, i din takt (se 3.6).
 
-**Ändrat sedan v0.1:**
+**Ändrat i v0.3:**
+- Hälsokollen kan göras hemifrån eller digitalt i stället för på vårdcentralen.
+- Du tar alla valpturer själv. Sömnplanen satsar därför på mer tid i sängen.
+- Mejeri är bekräftat.
+- Du har en Pixel Watch 2.
+- Energidrycken är sockerfri, så det som spelar roll är koffeinet.
+
+**Ändrat i v0.2:**
 - Planen följer läkarens råd om hjärtat: inga intervaller och ingen maxansträngning.
 - All träning ryms inom 30 min/dag.
 - Kosten är vegetarisk, utan ägg och fisk, och bygger på slow cooker.
 - Fokus på småätande och energidryck.
-- Snarkning tas upp med vården.
 - Lovable är byggplattformen.
 
 ---
@@ -27,17 +33,17 @@
 
 | Faktor | Vad det betyder för planen |
 |---|---|
-| **Hjärtfel, och läkaren har sagt nej till maxträning** | Ingen intervallträning och ingen maxansträngning. Styrketräningen hålls måttlig. Steg 1 är att ta reda på exakt diagnos och vilken gräns som gäller (se 3.6). |
+| **Hjärtfel, och läkaren har sagt nej till maxträning** | Ingen intervallträning och ingen maxansträngning. Styrketräningen hålls måttlig. Läs Journalen på 1177 för att se exakt diagnos och vilken gräns som gäller (se 3.6). |
 | **Diabetes i släkten** | Det gör viktnedgång, styrketräning, fiber och mindre socker extra värdefullt. Ta HbA1c i blodprovet. |
-| **Du snarkar mycket** | Ta upp det med vården och fråga om en utredning för sömnapné. Det är mycket vanligt och går att behandla. |
+| **Du snarkar mycket** | Ta upp det vid ett digitalt läkarbesök och nämn hjärtfelet (se 3.6). |
 | **Ca 30 min/dag** | All träning och allt lugn ryms inom 30 minuter. Resten bygger vi in i det du redan gör. |
-| **Valp på 13 veckor, ute 3 gånger per natt** | Sömnplanen utgår från valpfasen. |
+| **Valp på 13 veckor, ute 3 gånger per natt. Du tar alla turer och somnar om på ~3 min** | Mer tid i sängen och längre tid mellan turerna. |
 | **Vegetarian utan ägg och fisk** | Proteinet kommer från mejeri, soja och baljväxter. Kolla B12 och järn i blodprovet. |
 | **Godis, småätande och en energidryck om dagen** | Det här är de största hävstängerna för vikten. |
 
 ### Prioriteringar
-1. **Vårdcentralen:** klargör hjärtat, utred snarkningen och ta blodprover. Då kan resten av planen bli rätt.
-2. **Sömn:** strategi för valpen och fasta tider.
+1. **Hälsokollen hemifrån, i din takt:** Journalen på 1177, blodtryck hemma, blodprover och ett digitalt läkarbesök.
+2. **Sömn:** 8 timmar i sängen under valpfasen och fasta tider.
 3. **Mat:** struktur mot småätande och godis, och att fasa ut energidrycken.
 4. **Styrka:** 3 × 20 min i veckan, måttligt.
 5. **Lugn:** 5–10 min om dagen, plus SOS-verktyg när ångesten kommer.
@@ -62,12 +68,15 @@
 
 - **Fast uppstigningstid** varje dag (±30 min). Det enskilt viktigaste när sömnen är oregelbunden.
 - **Sängtid:** uppstigning minus 7,5 t.
-- **Valpen (13 veckor):**
+- **Det viktigaste för dig är tiden i sängen.** Du somnar om på 3 minuter, så valpturerna är inte det stora problemet. Att du somnar så snabbt är dessutom ett vanligt tecken på att kroppen har en sömnskuld. Du sover 5 t 48 min, så det du behöver mest är fler timmar i sängen.
+  - **Under valpfasen: sikta på 8 timmar i sängen.** Turerna tar ungefär 30–45 min per natt, så då blir det ungefär 7 timmar sömn.
+  - Har du svårt att få till det: flytta sängtiden 15 minuter tidigare per vecka.
+- **Valpen (13 veckor), du tar alla turer:**
   - **Gå ut sista gången precis innan du lägger dig.**
-  - **Förläng tiden mellan nattrastningarna.** När valpen har varit torr några nätter i rad, skjut fram tiden 15–30 min. Målet är att komma ner till 1 gång per natt inom några veckor. De flesta valpar klarar hela natten någon gång vid 4–6 månaders ålder.
-  - **Turas om med din sambo**, gärna varannan natt. Då får ni båda en hel natts sömn varannan natt, vilket är mycket mer återhämtande än att båda väcks av alla tre turerna.
-  - **Gör nattrastningen kort och tråkig:** svagt ljus och ingen mobil. Använd appens **Nattläge** med lugn andning så att du somnar om snabbare.
-- **Snarkning:** Ta upp det med vården och be om en utredning för sömnapné. Den görs ofta som en enkel mätning hemma under en natt. Sömnapné är vanlig och går att behandla, och behandlingen ger ofta mycket bättre sömn och energi. Viktnedgång minskar dessutom ofta snarkningen.
+  - **Förläng tiden mellan turerna.** När valpen har varit torr några nätter i rad, skjut fram första turen 15 minuter. Målet är 1–2 turer per natt inom några veckor. De flesta valpar klarar hela natten någon gång vid 4–6 månaders ålder.
+  - **Logga turerna i Nattläget.** Tryck på "Valpen ute nu", så föreslår appen när du kan vänta lite längre.
+  - **Gör turen kort och tråkig:** svagt ljus och ingen mobil förutom Nattläget.
+- **Snarkning:** Ta upp det vid ett digitalt läkarbesök och **nämn hjärtfelet.** Snarkning tillsammans med ett hjärtfel brukar tas på större allvar än snarkning ensam. Sömnapné är vanligt och går att behandla. Viktnedgång minskar dessutom ofta snarkningen.
 - **Koffein:** inget efter kl. 14 (se 3.3 om energidrycken).
 - **Kvällsrutin:** skärmarna ner 30 min innan sömn, dämpat ljus och lugnt innehåll sista timmen.
 
@@ -78,7 +87,7 @@
 - **På cykeln:** ta det lugnare i backarna och undvik Peak-zonen på klockan tills du har fått en pulsgräns. Du ska kunna prata i korta meningar.
 - **Styrka:** måttlig. Du ska alltid kunna göra minst 3 reps till. Andas ut när du tar i och håll aldrig andan.
 - **Avbryt och kontakta vården** vid bröstsmärta, hjärtklappning, yrsel eller ovanlig andfåddhet.
-- När läkaren har gett dig en pulsgräns lägger vi in den i appen och ställer in klockan efter den.
+- **När du har fått en pulsgräns** lägger vi in den i appen. Ställ också in den som en egen pulszon i Fitbit-appen för din Pixel Watch 2, så får du en signal om du går över den.
 
 **Tidsbudget**
 
@@ -169,9 +178,12 @@ Receptbanken i appen bygger vi i fas 2, med protein per portion.
 - **Laga i omgångar i slow cookern.** Då blir det färre timmar i köket och färre tillfällen att småäta.
 - **Stäng köket efter middagen:** diska, torka av och släck i köket.
 
-**Energidrycken**
-- **Fasa ut den**, och fråga läkaren om den. Koffein och andra stimulerande ämnen kan påverka hjärtrytmen, och den innehåller ofta mycket socker.
-- **Gör det i steg:** byt först till en sockerfri variant, sedan till kaffe före kl. 14, sedan till kolsyrat vatten eller te.
+**Energidrycken (sockerfri)**
+- **Bra att den är sockerfri.** Det som spelar roll är koffeinet och andra stimulerande ämnen. De kan påverka hjärtrytmen och sömnen.
+- **Fasa ut den i steg, och fråga läkaren vid det digitala besöket.**
+  1. Drick den före kl. 14.
+  2. Byt den mot en kopp kaffe före kl. 14.
+  3. Byt till kolsyrat vatten eller te.
 
 **Godis (ditt beroende)**
 - **Ha inget godis hemma.**
@@ -202,26 +214,25 @@ Receptbanken i appen bygger vi i fas 2, med protein per portion.
 - **Moduler (fas 2):** en kort KBT/ACT-modul i veckan om dödsångest, oroskvart, kontrollbeteenden, värderingar och närvaro.
 - **Sök hjälp:** Ta upp ångesten på samma besök som hjärtat. Du kan få KBT via vårdcentralen eller som internetbehandling via 1177.
 
-### 3.6 Vårdcentralen: steg 1
+### 3.6 Hälsokoll hemifrån, i din takt
+Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan något besök. Ta en sak i taget, när du hinner. Checklistan finns i appen under Framsteg → Hälsokoll.
 
-**Före besöket:** Logga in på **1177 → Journalen** och se om diagnosen för hjärtfelet och läkarens anteckningar finns där.
-
-**Ta med till besöket** (checklistan finns i appen under Framsteg → Hälsokoll):
-1. Vad heter mitt hjärtfel, och vilken **maxpuls eller intensitet** gäller för mig? Kan jag styrketräna med måttlig belastning?
-2. **Energidryck och koffein:** är det okej med mitt hjärta?
-3. **Snarkning:** kan jag utredas för sömnapné?
-4. **Blodprover:**
+1. **Journalen på 1177** (5 min från soffan): Vad heter hjärtfelet, och vad skrev läkaren om träning? Där kan finnas svaret på det viktigaste redan nu.
+2. **Blodtrycksmätare för överarmen** (finns på apotek): Gör en mätvecka med 2 mätningar morgon och kväll i 4 dagar, och logga dem i appen. Mät sedan en gång i månaden. Mät inte varje dag.
+3. **Blodprover** via en digital vårdgivare eller en privat provtagningstjänst. Du beställer i mobilen och lämnar provet på ett labb.
    - HbA1c (diabetes i släkten)
    - blodfetter
    - leverprover
    - kreatinin
    - Hb
-   - B12
-   - järn/ferritin
+   - B12 och ferritin (eftersom du är vegetarian)
    - D-vitamin
    - Lp(a), som räcker att ta en gång i livet
-5. **Blodtryck**
-6. **Ångesten:** finns KBT?
+4. **Digitalt läkarbesök** (video i mobilen, ofta samma dag och på kvällen): Ta med blodtrycket och provsvaren, och fråga om:
+   - vilken pulsgräns som gäller och om styrketräning är okej
+   - energidrycken
+   - snarkningen. Nämn hjärtfelet.
+5. **Ångesten:** KBT finns digitalt, via 1177 eller via en digital vårdgivare.
 
 ### 3.7 Säkerhet
 - **Cykeln:** hjälm, lampor och reflexer. Det är mörkt nu.
@@ -263,14 +274,14 @@ Receptbanken i appen bygger vi i fas 2, med protein per portion.
 
 | Fas | När | Innehåll |
 |---|---|---|
-| **0: Start** | Denna vecka | Läs Journalen, boka vårdcentralen, kom överens med din sambo om valpnätterna, köp eventuellt en 16 kg-kettlebell |
+| **0: Start** | När du hinner | Läs Journalen på 1177, köp en blodtrycksmätare, sikta på 8 timmar i sängen, köp eventuellt en 16 kg-kettlebell |
 | **1: Första version** | Nu | Idag, Lugn (med Nattläge och SOS), Träna, en första version av Mat och Framsteg med Hälsokoll |
 | **2: Hela vardagen** | Vecka 2–4 | Lovable Cloud med synk, receptbank och veckomeny för slow cooker med inköpslista, KBT-moduler, pulsgränsen från läkaren |
 | **3: Smart** | Vecka 5 och framåt | AI-coach (Claude), veckorapport, påminnelser, eventuellt data från klockan |
 
 ### Mål för de första 12 veckorna (till mitten av mars 2027)
-- **Vården:** besöket är gjort, pulsgränsen är känd och blodproverna är tagna
-- **Sömn:** snitt minst 6 t 45 min, och valpen ute högst 1 gång per natt
+- **Hälsokoll:** Journalen är läst, en mätvecka för blodtryck är gjord, blodproverna är tagna och pulsgränsen är känd
+- **Sömn:** snitt minst 6 t 45 min, och valpen ute högst 1–2 gånger per natt
 - **Vikt:** 5–6 kg lättare (veckosnitt)
 - **Styrka:** 30 pass
 - **Mat:** energidrycken är utfasad, köket stängt efter middagen 5 av 7 kvällar och godis en planerad gång i veckan
@@ -279,7 +290,11 @@ Receptbanken i appen bygger vi i fas 2, med protein per portion.
 ---
 
 ## 7. Öppna frågor
-1. **Bilden på ditt schema kom inte med.** Skicka den igen, eller skriv ungefär hur en vanlig dag ser ut.
-2. **Mejeri:** Äter du mejeriprodukter (kvarg, keso, yoghurt, ost)? Planen förutsätter ja.
-3. **Klocka:** Vilken klocka har du, Pixel Watch eller Fitbit?
-4. **Energidrycken:** Är den med eller utan socker?
+1. **Bilden på ditt schema** har inte kommit fram. Skicka den igen, eller skriv ungefär hur en vanlig dag ser ut (väckning, jobb, stall, middag, sängtid).
+
+**Besvarat:**
+- Du äter mejeri.
+- Du har en Pixel Watch 2.
+- Energidrycken är sockerfri.
+- Din sambo kan inte ta valpturerna.
+- Vårdcentralen är svår att få tid på.
