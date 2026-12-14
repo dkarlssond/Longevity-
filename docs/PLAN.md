@@ -67,13 +67,30 @@ Schemat för november följer en rytm på två veckor:
 - **Pass på 12–23** följs av ett pass som börjar kl. 12. Gå upp senare de morgnarna. Det är bättre att flytta väckningen än att ta bort sömn.
 - **Koffein:** inget koffein senare än 8 timmar före sängtid, i stället för en fast tid. På en sen vecka blir gränsen ungefär 15:30. På en tidig vecka blir den ungefär 14:00.
 
+**Stallet (Lollan och Kygo)**
+- Stallet sköts varje dag. Jobbar du sent görs stallet på morgonen. Jobbar du tidigt görs det på kvällen.
+- Förslag på mockschema:
+
+| | Mån | Tis | Ons | Tor | Fre | Lör | Sön |
+|---|---|---|---|---|---|---|---|
+| Ert stallpass | Kygo | Lollan | Kygo | Lollan | Kygo | Lollan | Kygo jämn vecka, Lollan udda vecka |
+
+- **En morgon med sent pass:**
+  - Väckning 07:00 och hundarna.
+  - Frukost.
+  - Stallet ungefär 08–09.
+  - Styrkepass ungefär 09:30–09:50.
+  - Lunch hemma.
+  - Cykla till jobbet ungefär 11:30.
+- **En dag med tidigt pass:** Stallet görs efter jobbet. Styrkepasset passar därför bäst på lediga dagar. En tidig vecka har tre lediga dagar i rad (lördag–måndag), så alla tre passen kan läggas där.
+
 **Styrkepassen läggs efter skiftet**
 
 | Dagstyp | När passar ett 20-minuterspass? |
 |---|---|
 | Ledig dag | När som helst |
 | Sent pass (börjar 11–13) | På förmiddagen före jobbet, t.ex. kl. 9:30 |
-| Tidigt pass (07–15/16) | Efter jobbet, före middagen |
+| Tidigt pass (07–15/16) | Helst en ledig dag. Annars efter stallet och före middagen. |
 | Lördag och söndag på en sen vecka, och dagen efter ett pass till 23 | Bara fotrehab och lugn, vila från styrka |
 
 **Maten läggs också efter skiftet**
@@ -330,10 +347,11 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 ---
 
 ## 7. Öppna frågor
-1. **Stall och hundar:** När på dagen sköter du hästarna, morgon eller kväll? Det avgör var styrkepasset passar bäst på tidiga dagar.
+1. **Mockschemat:** Har jag förstått rätt att era dagar är de som står Kygo eller Lollan (Kygo mån/ons/fre, Lollan tis/tor/lör, söndag varannan vecka)?
 
 **Besvarat:**
 - Skiftschemat: tidig vecka och sen vecka (se 1b).
+- Hästarna: stallet görs på morgonen när du jobbar sent och på kvällen när du jobbar tidigt.
 - Du äter mejeri.
 - Du har en Pixel Watch 2.
 - Energidrycken är sockerfri.
