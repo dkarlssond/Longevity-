@@ -1,292 +1,261 @@
-# Longevity-appen – Plan v0.1
+# Longevity-appen – Plan v0.2
 
-*Daniels personliga app för ett långt, starkt och lugnt liv. Utkast 2026-12-14, vi planerar vidare tillsammans.*
+*Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-14 med dina svar.*
 
-> Appen stödjer vanor och ersätter inte vården. Gör en hälsokontroll på vårdcentralen som startpunkt, och prata med vården om ångesten om den tar mycket plats.
+> Appen stödjer vanor och ersätter inte vården. Gör ett besök på vårdcentralen som startpunkt (se 3.6).
+
+**Ändrat sedan v0.1:**
+- Planen följer läkarens råd om hjärtat: inga intervaller och ingen maxansträngning.
+- All träning ryms inom 30 min/dag.
+- Kosten är vegetarisk, utan ägg och fisk, och bygger på slow cooker.
+- Fokus på småätande och energidryck.
+- Snarkning tas upp med vården.
+- Lovable är byggplattformen.
 
 ---
 
-## 1. Utgångsläge: vad din data säger
+## 1. Utgångsläge
 
 ### Det här gör du redan riktigt bra
-- **Du rör dig i vardagen på toppnivå.** Du går ~16 800 steg/dag. För personer under 60 slutar nyttan för livslängden att öka vid ungefär 8 000–10 000 steg/dag, och du ligger långt över det.
-- **Du får kondition varje dag.** Du cyklar 2 × 6,6 km med puls 135–155 och får ~57 aktiva zonminuter/dag. WHO rekommenderar 150 minuter i veckan, och du ligger långt över.
-- **Du har djur, natur och rörelse som en del av livet** (hund och stall). Det ger både motion och återhämtning.
-- **Du har redan börjat med styrka** och har utrustning hemma.
+- **Du rör dig i vardagen på toppnivå.** Du går ~16 800 steg/dag. För personer under 60 slutar nyttan för livslängden att öka vid ungefär 8 000–10 000 steg/dag.
+- **Du har kondition varje dag** genom cykelpendlingen, och ~57 aktiva zonminuter/dag är långt över WHO:s rekommendation.
+- **Du dricker ingen alkohol och använder varken tobak eller snus.** Det är två av de största enskilda faktorerna för ett långt liv, och där gör du redan rätt.
+- **Du lagar maten från grunden** och tar med matlåda. Det är en stark grund.
+- **Du har djur, natur och rörelse som en del av livet**, och dessutom en sambo att dela vardagen med.
 
-### De största hävstängerna, i prioritetsordning
+### Det vi tar hänsyn till
 
-| # | Område | Nu | Därför spelar det roll |
-|---|---|---|---|
-| 1 | **Sömn** | 5 t 48 min, 1–3 uppvaknanden | Kort sömn ökar sötsug och hunger. Den försämrar också återhämtning, humör och ångest och höjer vilopulsen. Bättre sömn gör alla andra delar lättare. |
-| 2 | **Kost & vikt** | 95,6 kg, BMI 30,5 | Du rör dig redan mycket, så nu är det främst maten som avgör vikten. Går du ner 10 % blir det stor skillnad för blodtryck, blodsocker, blodfetter, leder och fötter. |
-| 3 | **Styrka & muskelmassa** | Lätta vikter (8–12 kg) | Muskelstyrka är en av de starkaste markörerna för ett långt och självständigt liv. Du har stort utrymme att öka snabbt. |
-| 4 | **Lugn & ångest** | Nyväckt dödsångest, HRV 22 ms | Stress och oro påverkar sömn, mat och hjärta. Dödsångest är vanlig och går att behandla. |
-| 5 | **Känna sina siffror** | Blodtryck och blodprover saknas | Med en baslinje vet du hur det står till i stället för att gissa. |
+| Faktor | Vad det betyder för planen |
+|---|---|
+| **Hjärtfel, och läkaren har sagt nej till maxträning** | Ingen intervallträning och ingen maxansträngning. Styrketräningen hålls måttlig. Steg 1 är att ta reda på exakt diagnos och vilken gräns som gäller (se 3.6). |
+| **Diabetes i släkten** | Det gör viktnedgång, styrketräning, fiber och mindre socker extra värdefullt. Ta HbA1c i blodprovet. |
+| **Du snarkar mycket** | Ta upp det med vården och fråga om en utredning för sömnapné. Det är mycket vanligt och går att behandla. |
+| **Ca 30 min/dag** | All träning och allt lugn ryms inom 30 minuter. Resten bygger vi in i det du redan gör. |
+| **Valp på 13 veckor, ute 3 gånger per natt** | Sömnplanen utgår från valpfasen. |
+| **Vegetarian utan ägg och fisk** | Proteinet kommer från mejeri, soja och baljväxter. Kolla B12 och järn i blodprovet. |
+| **Godis, småätande och en energidryck om dagen** | Det här är de största hävstängerna för vikten. |
 
-### Siffror att följa som trender, inte dag för dag
-- **Vilopuls 72 och HRV 22 ms** är sämre än man kan vänta sig med din aktivitetsnivå. Troligen beror det på sömnbrist, vikt och stress, och de brukar förbättras när sömnen blir bättre. Följ dem månadsvis för att se att det du gör ger effekt.
-- **Klockans kaloriförbrukning (4 080 kcal/dag)** är troligen för hög, eftersom klockor ofta överskattar. Utgå från vågens veckosnitt när du justerar maten, inte från klockans siffra.
+### Prioriteringar
+1. **Vårdcentralen:** klargör hjärtat, utred snarkningen och ta blodprover. Då kan resten av planen bli rätt.
+2. **Sömn:** strategi för valpen och fasta tider.
+3. **Mat:** struktur mot småätande och godis, och att fasa ut energidrycken.
+4. **Styrka:** 3 × 20 min i veckan, måttligt.
+5. **Lugn:** 5–10 min om dagen, plus SOS-verktyg när ångesten kommer.
 
 ---
 
 ## 2. Grundprincip: appen ska lugna, inte oroa
-
-Hälsooptimering kan lätt bli en del av ångesten. Man mäter, kontrollerar och letar trygghet i siffror, och oron växer. Därför bygger vi appen efter de här reglerna:
-
 1. **Gör i stället för att grubbla.** Appen visar vad du ska göra i dag, inte risker.
-2. **Trender i stället för dagsvärden.** Vikt, sömn och puls visas som veckosnitt. Dagens siffra kan döljas.
+2. **Trender i stället för dagsvärden.** Vikten visas som snitt för 7 dagar och sömnen som snitt för veckan.
 3. **Ingen livslängdsräknare**, inga riskprocent och ingen nedräkning.
-4. **Bra nog räcker.** Gör du 80 % av planen är det full pott. En missad dag nollställer ingenting, så det finns inga streaks som bryts.
+4. **Bra nog räcker.** Gör du 80 % av dagens checklista är det full pott. Det finns inga streaks som bryts.
 5. **Max 2 minuter loggning per dag.**
-6. **Lugnt läge:** en knapp som döljer alla siffror under en period.
-7. **Ett gott liv, inte bara ett långt.** Värderingar, relationer och glädje är med.
+6. **Lugnt läge** döljer alla siffror.
+7. **Ett gott liv, inte bara ett långt.**
 
 ---
 
 ## 3. De sju pelarna
 
-### 3.1 Sömn (pelare nr 1)
-**Mål:** snitt 7 t inom 12 veckor, minst 6 t 45 min medan valpen är liten.
+### 3.1 Sömn
+**Mål:** snitt minst 6 t 45 min under valpfasen, därefter 7 t eller mer.
 
-- Gå upp på samma tid alla dagar (±30 min). Räkna ut sängtiden baklänges: väckning minus 7,5 t.
-- Kvällsrutin på 30 min: lägg undan skärmarna, dämpa ljuset och gör 10 min lugnövning (se 3.5).
-- Ingen koffein efter kl. 14. Alkohol försämrar sömnen, även om man somnar lättare.
-- Svalt (~18 °C), mörkt och tyst sovrum.
-- Dagsljus utomhus på morgonen, till exempel på hundpromenaden. Det är extra viktigt under den svenska vintern.
-- **Valpfasen:**
-  - Gör nattrastningen kort och tråkig: svagt ljus, ingen mobil och ingen lek.
-  - Använd andningen 4–6 för att somna om.
-  - Lägg dig tidigare för att kompensera.
-  - Valpen klarar längre tid utan att gå ut ju äldre den blir, så det här går över.
-- Nämn för vården om du snarkar mycket, om någon har märkt andningsuppehåll eller om du är mycket trött på dagen trots att du sover längre.
+- **Fast uppstigningstid** varje dag (±30 min). Det enskilt viktigaste när sömnen är oregelbunden.
+- **Sängtid:** uppstigning minus 7,5 t.
+- **Valpen (13 veckor):**
+  - **Gå ut sista gången precis innan du lägger dig.**
+  - **Förläng tiden mellan nattrastningarna.** När valpen har varit torr några nätter i rad, skjut fram tiden 15–30 min. Målet är att komma ner till 1 gång per natt inom några veckor. De flesta valpar klarar hela natten någon gång vid 4–6 månaders ålder.
+  - **Turas om med din sambo**, gärna varannan natt. Då får ni båda en hel natts sömn varannan natt, vilket är mycket mer återhämtande än att båda väcks av alla tre turerna.
+  - **Gör nattrastningen kort och tråkig:** svagt ljus och ingen mobil. Använd appens **Nattläge** med lugn andning så att du somnar om snabbare.
+- **Snarkning:** Ta upp det med vården och be om en utredning för sömnapné. Den görs ofta som en enkel mätning hemma under en natt. Sömnapné är vanlig och går att behandla, och behandlingen ger ofta mycket bättre sömn och energi. Viktnedgång minskar dessutom ofta snarkningen.
+- **Koffein:** inget efter kl. 14 (se 3.3 om energidrycken).
+- **Kvällsrutin:** skärmarna ner 30 min innan sömn, dämpat ljus och lugnt innehåll sista timmen.
 
-### 3.2 Träning
-**Upplägg:** Konditionen har du redan. Vi lägger till styrka 3 gånger i veckan, fotrehab varje dag och rörlighet. Allt är anpassat för hälsporren.
+### 3.2 Träning: max 30 min per dag
 
-**Veckoschema (förslag)**
+**Hjärtat först.** Du har levt med hjärtfelet länge och cyklar varje dag. Det vi behöver är att veta exakt vilken gräns läkaren har satt, så att planen följer den. Fram till dess gäller:
+- **Ingen intervallträning och ingen maxansträngning.**
+- **På cykeln:** ta det lugnare i backarna och undvik Peak-zonen på klockan tills du har fått en pulsgräns. Du ska kunna prata i korta meningar.
+- **Styrka:** måttlig. Du ska alltid kunna göra minst 3 reps till. Andas ut när du tar i och håll aldrig andan.
+- **Avbryt och kontakta vården** vid bröstsmärta, hjärtklappning, yrsel eller ovanlig andfåddhet.
+- När läkaren har gett dig en pulsgräns lägger vi in den i appen och ställer in klockan efter den.
 
-| Dag | Pass |
-|---|---|
-| Mån | Styrka A (35 min) + fotrehab |
-| Tis | Pendling + rörlighet 10 min |
-| Ons | Styrka B (35 min) + fotrehab |
-| Tor | Pendling. Valfritt: ett intervallpass på cykeln, t.ex. 4 × 4 min tungt i en säker backe |
-| Fre | Styrka A + fotrehab |
-| Lör | Lång hundpromenad eller tid i naturen, gärna med någon |
-| Sön | Vila + veckoplanering (meny, inköpslista, nästa veckas pass) |
+**Tidsbudget**
 
-Passen växlar mellan veckorna: den ena veckan A-B-A, nästa B-A-B.
-
-**Styrka A: golv och sittande**
-
-| Övning | Set × reps | Startvikt |
+| Dag | Innehåll | Tid |
 |---|---|---|
-| KB golvpress | 4 × 8–12 | 8 kg |
-| Enarmsrodd med knä och hand på soffa/stol | 4 × 8–12 per arm | 12 kg |
-| Höftlyft (glute bridge) med KB på höften | 3 × 12–15 | 12 kg |
-| KB-press på ett knä | 3 × 8–10 per arm | 8 kg |
-| Dead bug | 3 × 8 per sida | kroppsvikt |
-| Sidoplanka (på knän eller fötter) | 3 × 20–40 s per sida | kroppsvikt |
+| Styrkedag (3 per vecka, vilka dagar som helst) | Pass A eller B (20 min) + fotrehab (5) + lugn (5) | 30 min |
+| Övriga dagar | Fotrehab (5) + lugn (5–10) + eventuellt rörlighet (10) | 10–25 min |
 
-**Styrka B: golv och sittande**
+**Koppla övningarna till det du redan gör**
+- Gör fotrehaben medan kaffet bryggs eller framför tv:n.
+- Andas med Nattläget under valpturerna.
+- Gör 5 min lugn andning i sängen innan du somnar.
+
+**Passen roterar A, B, A, B** och sitter inte på bestämda dagar, eftersom livet med djuren är oförutsägbart. Målet är 3 pass i veckan.
+
+**Pass A (~20 min, 60–90 s vila mellan set)**
 
 | Övning | Set × reps | Start |
 |---|---|---|
-| Armhävningar, först lutande mot soffa, sedan på golvet | 3 × 6–12 | kroppsvikt |
+| KB golvpress | 3 × 8–12 | 8 kg |
+| Enarmsrodd med knä och hand på soffa | 3 × 8–12 per arm | 12 kg |
+| Höftlyft med KB på höften | 3 × 12–15 | 12 kg |
+| Dead bug | 2 × 8 per sida | kroppsvikt |
+| Sidoplanka | 2 × 20–30 s per sida | kroppsvikt |
+
+**Pass B (~20 min)**
+
+| Övning | Set × reps | Start |
+|---|---|---|
+| Armhävningar, lutande mot soffa | 3 × 6–12 | kroppsvikt |
 | Sittande rodd med band runt fötterna | 3 × 12–15 | grått band |
-| Latsdrag på knä med band fäst högt i dörren | 3 × 12–15 | blått band |
+| Latsdrag på knä med band fäst i dörren | 3 × 12–15 | blått band |
 | Enbens höftlyft | 3 × 8–12 per ben | kroppsvikt |
-| Liggande KB pullover | 3 × 10–12 | 8 kg |
-| Bicepscurl + tricepspress med band | 3 × 10–12 | 8 kg / blått band |
-| Pallof press på knä med band | 3 × 10 per sida | blått band |
-| Bird dog | 3 × 8 per sida | kroppsvikt |
+| KB-press på ett knä | 3 × 8–10 per arm | 8 kg |
+| Bird dog | 2 × 8 per sida | kroppsvikt |
 
-**Så ökar du (dubbel progression):** När du klarar det högsta antalet reps i alla set ökar du vikten eller byter till en svårare variant nästa pass. Appen föreslår det automatiskt.
+**Så ökar du:** Klarar du det högsta antalet reps i alla set, och det kändes lätt eller lagom, ökar du vikten nästa gång. Kändes det tungt ökar du inte. Ett steg på 16 kg saknas mellan 12 och 20 kg, så en kettlebell på 16 kg är ett bra köp.
 
-**Utrustningstips:** Steget mellan 12 och 20 kg är stort, så en kettlebell på 16 kg gör det mycket lättare att öka. Med en räcke i dörrkarmen kan du köra calisthenics: först hängningar, sedan negativa chins och till sist chins.
+**Fotrehab (5 min per dag)**
+- Vadstretch mot vägg: 2 × 30 s per ben
+- Stretch av fotsulan: 3 × 15 s
+- Rulla fotsulan mot en boll eller en fryst flaska: 1 min
+- Långsamma tåhävningar: 2 × 10, men bara om smärtan inte går över 3 av 10
 
-**Fotrehab varje dag, 6–8 min**
-- Vadstretch mot vägg, med rakt och böjt knä: 2 × 30 s per ben
-- Stretch av fotsulan (dra tårna bakåt): 3 × 15 s
-- Rulla fotsulan mot en boll eller en fryst vattenflaska: 1–2 min
-- Tåövningar (krafsa ihop en handduk, sprid tårna): 1 min
-- Långsamma tåhävningar (3 s upp, 2 s paus, 3 s ner) när smärtan tillåter: 3 × 10–12
+I de flesta regioner kan du boka en fysioterapeut direkt, utan remiss.
 
-Lätt smärta, upp till ungefär 3 av 10, är okej om den har gått över till nästa dag. I de flesta regioner kan du boka en fysioterapeut direkt utan remiss, och en bedömning av foten är värd tiden.
+### 3.3 Kost: vegetarisk, slow cooker och matlåda
 
-**Fas 2, när fötterna tål mer (ungefär vecka 8–12):** goblet squat, KB-marklyft, step-ups, farmer's carry, kettlebell swing och progression mot chins.
+**Protein (~130 g/dag) utan kött, fisk och ägg**
 
-**Kondition:** Pendlingen ger dig basen. Ett intervallpass i veckan (4 × 4 min) är det effektivaste sättet att höja syreupptagningen (VO₂max), som är en av de starkaste markörerna för lång livslängd.
+| Måltid | Exempel | Protein |
+|---|---|---|
+| Frukost | 250 g kvarg, havregryn, bär och en matsked frön eller jordnötssmör | ~35 g |
+| Lunch (matlåda) | Slow cooker-gryta med linser eller bönor och sojabitar eller sojafärs | ~30–35 g |
+| Mellanmål | 200 g keso eller skyr med frukt | ~20–25 g |
+| Middag | Tofu- eller tempehwok, eller bönpasta med grönsaker | ~30 g |
+| Kväll (om du är hungrig) | Grekisk yoghurt med frukt | ~10 g |
 
-**Säkerhet på cykeln i mörkret:** hjälm, lampor fram och bak och reflexer. Du cyklar mycket, och det här är det enklaste skyddet som finns.
+**Proteinkällor:**
+- kvarg, skyr, keso, grekisk yoghurt och mjölk
+- tofu, tempeh, sojabitar, sojafärs och edamame
+- linser, bönor och kikärtor
+- bönpasta
+- halloumi (i måttliga mängder)
+- nötter och frön
 
-### 3.3 Kost
-Det här är ingen diet. Det är ett sätt att äta som du kan hålla resten av livet.
+**Slow cooker-rätter för matlådor**, 4–6 portioner som kan stå medan du är i stallet:
+- chili sin carne med sojafärs och svarta bönor
+- röd linsdal med spenat
+- kikärtscurry
+- vit bönsoppa med grönkål
+- gryta med sojabitar och rotfrukter
+- paneer tikka masala
 
-**Dagliga mål som appen bockar av**
-- Protein till varje måltid, totalt ca 130–150 g/dag. Ungefär en handflata protein per måltid plus ett proteinrikt mellanmål.
-- 2 frukter, och grönsaker till lunch och middag. Siktet är 500 g frukt och grönt per dag.
-- Tallriksmodellen till lunch och middag: hälften grönsaker, en fjärdedel protein och en fjärdedel potatis eller fullkorn.
-- Vatten som dryck.
+Receptbanken i appen bygger vi i fas 2, med protein per portion.
 
-**Ät mer**
-- grönsaker, rotfrukter, bär och frukt
-- baljväxter: bönor, linser, kikärtor
-- fisk och skaldjur 2–3 gånger i veckan
-- ägg och kyckling
-- kvarg, skyr, kesella och naturell yoghurt
-- fullkorn och havre
-- nötter och frön, en näve om dagen
-- raps- och olivolja
+**Näringsämnen att hålla koll på som vegetarian:**
+- **B12 och järn (ferritin):** ta med dem i blodprovet.
+- **Omega-3:** du äter inte fisk, så använd rapsolja och ät valnötter och linfrö. Fråga gärna om algolja (EPA/DHA).
+- **Jod:** använd jodberikat salt.
+- **D-vitamin:** särskilt på vintern.
+
+**Småätande under dagen**
+- **Ät på fasta tider:** frukost, lunch, mellanmål, middag och eventuellt ett kvällsmål. Inget däremellan.
+- **Smaka en gång per rätt** med en sked, och sedan är det klart.
+- **Ha något annat i munnen när du lagar mat:** tuggummi, te eller kolsyrat vatten.
+- **Laga inte mat när du är hungrig.** Ät ditt mellanmål först.
+- **Laga i omgångar i slow cookern.** Då blir det färre timmar i köket och färre tillfällen att småäta.
+- **Stäng köket efter middagen:** diska, torka av och släck i köket.
+
+**Energidrycken**
+- **Fasa ut den**, och fråga läkaren om den. Koffein och andra stimulerande ämnen kan påverka hjärtrytmen, och den innehåller ofta mycket socker.
+- **Gör det i steg:** byt först till en sockerfri variant, sedan till kaffe före kl. 14, sedan till kolsyrat vatten eller te.
+
+**Godis (ditt beroende)**
+- **Ha inget godis hemma.**
+- **Planera in godis en gång i veckan, utan dåligt samvete.**
+- **Använd 10-minutersregeln:** ät en frukt, drick vatten och vänta.
+- **Ha alternativ hemma:** frukt och kvarg, bär och yoghurt, mörk choklad eller dadlar med jordnötssmör.
+- **Logga suget i appen** så att du ser när och varför det kommer.
+- **Sov mer.** Sömnbrist är en av de största drivkrafterna bakom sötsug.
 
 **Ät mindre**
-- läsk, saft, juice och energidryck
-- godis, bakverk, glass och kakor (planera in dem i stället för att förbjuda dem)
-- chips och snacks
-- chark (korv, bacon, salami) och rött kött, högst 350 g i veckan sammanlagt
-- snabbmat och färdigrätter med lång ingredienslista
+- godis, bakverk och glass
+- energidryck och läsk
+- chips
 - vitt bröd och söta flingor
-- alkohol: ju mindre desto bättre
+- ultraprocessade färdigrätter
 
-**Energi:** Sikta på att äta ca 500 kcal mindre än du gör av med per dag. Det ger ungefär 0,5 kg i veckan. Du behöver inte räkna kalorier varje dag. Följ veckosnittet på vågen i stället. Står vikten still i 3 veckor kan du minska kolhydratportionen eller ta bort ett tillfälle då du brukar äta snacks.
-
-**Mot sötsug**
-1. Ät en proteinrik frukost. Det kan minska sötsuget senare på dagen.
-2. Sov. Sömnbrist ökar sötsuget tydligt.
-3. Ha inte godis hemma. Köp en portion när du har bestämt att du ska äta det.
-4. Planera in det, till exempel lördagsgodis eller fredagsfika en gång i veckan, utan dåligt samvete.
-5. Använd 10-minutersregeln: ät en frukt, drick vatten och vänta 10 minuter. Ofta går suget över.
-6. Ha alternativ hemma: frukt och kvarg, bär och yoghurt, 2–3 rutor mörk choklad (minst 70 %) eller dadlar med jordnötssmör.
-7. Lär dig vad som triggar suget. Appen loggar när det kommer (tid, situation, känsla) så att du ser mönstret.
-
-**Exempeldag**
-- **Frukost:** kvarg eller skyr med bär, havregryn och nötter, samt kaffe
-- **Lunch:** matlåda med lax eller kyckling, potatis eller quinoa och mycket grönsaker
-- **Mellanmål:** frukt och kesella, eller ett ägg
-- **Middag:** enligt tallriksmodellen, t.ex. linsgryta, fisk med rotfrukter eller kycklingwok
-- **Kväll, om du är hungrig:** frukt och yoghurt
-
-### 3.4 Vikt och kroppssammansättning
-- **Delmål 1:** 86 kg (−10 %), ca 20 veckor
+### 3.4 Vikt
+- **Delmål 1:** 86 kg, ca 20 veckor
 - **Delmål 2:** 80 kg
-- **Slutmål:** ca 77 kg och 15 % kroppsfett. Räkna med 9–12 månader totalt.
-- Väg dig 3–7 morgnar i veckan. Appen visar bara snittet för de senaste 7 dagarna.
-- Mät midjan en gång i månaden, i höjd med naveln. Målet är under 94 cm. Midjemåttet är ett av de bästa enkla sätten att följa bukfettet.
+- **Slutmål:** ca 77 kg
+- Sikta på ungefär 0,5 kg i veckan. Följ snittet för 7 dagar, inte enskilda vägningar.
+- Mät midjan en gång i månaden. Målet är under 94 cm.
 
-### 3.5 Lugn, ångest och mental hälsa
-Dödsångest är mycket vanlig, särskilt i perioder då man börjar tänka mer på kroppen och framtiden. Den går att behandla, och KBT har bäst stöd i forskningen. Verktygen i appen är ett komplement till vården, inte en ersättning.
+### 3.5 Lugn och ångest
+- **Varje dag:** andas 4–6 (in 4 s, ut 6 s) i 5 min, och skriv 3 bra saker på kvällen.
+- **Ångest-SOS:** fysiologisk suck, 5-4-3-2-1, sätt ord på tanken, låt vågen gå över.
+- **Serier och filmer som triggar:** När ångesten är stark är det rimligt att välja lugnare innehåll på kvällen, särskilt sista timmen före sömn. På sikt vill vi inte att rädslan ska styra allt du gör, och där kan en KBT-behandlare hjälpa dig steg för steg.
+- **Moduler (fas 2):** en kort KBT/ACT-modul i veckan om dödsångest, oroskvart, kontrollbeteenden, värderingar och närvaro.
+- **Sök hjälp:** Ta upp ångesten på samma besök som hjärtat. Du kan få KBT via vårdcentralen eller som internetbehandling via 1177.
 
-**Varje dag (10 min)**
-- **Lugn andning:** andas in 4 sekunder och ut 6 sekunder, ungefär 6 andetag i minuten, i 5–10 minuter. Det sänker pulsen och kan höja HRV över tid.
-- **Avslappning vid läggdags:** kroppsskanning eller guidad avslappning.
-- **Kvällsanteckning:** tre saker som var bra under dagen.
+### 3.6 Vårdcentralen: steg 1
 
-**När ångesten kommer (SOS-knappen i appen)**
-1. **Fysiologisk suck:** två korta inandningar genom näsan och en lång utandning genom munnen. Gör det 3–5 gånger.
-2. **5-4-3-2-1:** nämn 5 saker du ser, 4 du hör, 3 du känner, 2 du luktar och 1 du smakar.
-3. **Sätt ord på tanken:** "Jag har tanken att jag ska dö" eller "att något är fel". Du behöver inte argumentera mot tanken eller lösa den.
-4. **Låt känslan vara kvar en stund.** Den når en topp och sjunker sedan av sig själv.
+**Före besöket:** Logga in på **1177 → Journalen** och se om diagnosen för hjärtfelet och läkarens anteckningar finns där.
 
-**KBT- och ACT-moduler, en kort modul i veckan**
-1. Vad dödsångest är och varför den kommer
-2. Oroskvarten: skjut upp oron till en bestämd tid på dagen
-3. Kontrollbeteenden: att googla symtom, kolla pulsen och söka trygghet håller ångesten vid liv
-4. Tankar är inte fakta
-5. Dina värderingar: vad vill du att dina år ska innehålla?
-6. Närvaro: livet händer nu
-7. Gradvis exponering (gärna tillsammans med en terapeut)
-8. Mening och relationer: det som gör livet värt att leva länge
+**Ta med till besöket** (checklistan finns i appen under Framsteg → Hälsokoll):
+1. Vad heter mitt hjärtfel, och vilken **maxpuls eller intensitet** gäller för mig? Kan jag styrketräna med måttlig belastning?
+2. **Energidryck och koffein:** är det okej med mitt hjärta?
+3. **Snarkning:** kan jag utredas för sömnapné?
+4. **Blodprover:**
+   - HbA1c (diabetes i släkten)
+   - blodfetter
+   - leverprover
+   - kreatinin
+   - Hb
+   - B12
+   - järn/ferritin
+   - D-vitamin
+   - Lp(a), som räcker att ta en gång i livet
+5. **Blodtryck**
+6. **Ångesten:** finns KBT?
 
-**Sök hjälp om** ångesten tar mycket plats, stör sömnen eller får dig att undvika saker. Kontakta då vårdcentralen eller 1177. Du kan få KBT via vårdcentralen, och i många regioner finns den också som internetbehandling via 1177.
-
-**Relationer och mening:** Nära relationer är en av de tydligaste faktorerna för både livslängd och livskvalitet. Appen har ett enkelt veckomål: minst en riktig träff eller ett riktigt samtal med någon du tycker om.
-
-### 3.6 Hälsokontroller: känn dina siffror
-**Baslinje: boka nu, på vårdcentralen eller via privat provtagning**
-- blodtryck
-- blodfetter: totalkolesterol, LDL, HDL och triglycerider, gärna också ApoB
-- blodsocker (HbA1c)
-- leverprover (ALAT), som påverkas av vikt och alkohol
-- njurvärde (kreatinin) och blodvärde (Hb)
-- D-vitamin, särskilt på vintern i Sverige
-- Lp(a), som räcker att ta en gång i livet
-- vikt och midjemått
-
-**Därefter**
-- **Blodtryck:** en gång i månaden hemma, eller vid vårdbesök
-- **Blodprover:** om 6 månader för att se effekten, sedan en gång om året
-- **Tandläkare:** enligt kallelse
-
-Appen sparar värdena och visar hur de utvecklas. Kontrollerna är till för att få en baslinje och följa den. Ta inte nya prover om och om igen för att känna dig trygg.
-
-### 3.7 Livsstil & säkerhet
-- **Tobak och snus:** om du använder det är det en av de största enskilda vinsterna att sluta.
-- **Alkohol:** ju mindre desto bättre, och det påverkar sömnen.
-- **Cykeln:** hjälm, lampor och reflexer.
-- **Sol:** undvik att bränna dig.
-- **Dagsljus, natur och djur varje dag:** det har du redan.
+### 3.7 Säkerhet
+- **Cykeln:** hjälm, lampor och reflexer. Det är mörkt nu.
 
 ---
 
-## 4. Appen: struktur och funktioner
+## 4. Appen
 
-### Navigering (5 flikar)
-1. **Idag:** dagens plan i tre block (morgon, dag, kväll), en checklista, dagens pass och snabbloggning av sömn, vikt, humör och ångest (0–10). Max 2 minuter per dag.
-2. **Träna:** veckans schema och passen med instruktioner. Här loggar du set, reps och vikt och får förslag på när du ska öka. Fotrehab och rörlighet finns också här.
-3. **Mat:** dagens mål, guiden för vad du ska äta mer och mindre av, receptbank, veckomeny, inköpslista och sötsugs-SOS.
-4. **Lugn:** andning med animerad timer, kroppsskanning, ångest-SOS, KBT-moduler, dagbok och kvällsrutin.
-5. **Framsteg:** vecko- och månadsvyer för vikt (snitt), midja, styrka, sömn, vilopuls och HRV, plus hälsokontroller och milstolpar.
-
-Dessutom finns:
-- **Kunskap:** korta förklaringar till varför du gör det du gör
-- **Inställningar**
-- **Lugnt läge**
-
-### Rytmen i appen
-- **Morgon (1 min):** fyll i nattens sömn och vikten (valfritt) och se dagens plan.
-- **Under dagen:** bocka av det du gör.
-- **Kväll (10 min):** varva ner, skriv tre bra saker och fyll i humöret.
-- **Söndag (15 min):** reflektera över veckan, gör nästa veckas meny och inköpslista och titta på trenderna.
-
-### Vad som loggas
-
-| Hur ofta | Vad |
-|---|---|
-| Varje dag | Sömntid och checklistan (styrka, fot, lugn, 2 frukter, grönt, protein, inget oplanerat godis), humör, ångest, energi. Vikt om du vill. |
-| Varje pass | Övning, set, reps, vikt och hur tungt det kändes |
-| Varje månad | Midjemått, snitt för vilopuls och HRV (från klockan), styrketest |
-| Vid behov | Blodtryck och blodprover |
+### Flikarna
+1. **Idag:** dagens checklista i tre block, ringen som visar när du har gjort bra nog, snabbloggning (sömn, vikt, humör, ångest och energi) och SOS-knappen
+2. **Träna:** passen A och B med loggning, förslag på när du ska öka och fotrehab
+3. **Mat:** dagens mål, vad du ska äta mer och mindre av, sötsugs-SOS och logg över suget. Receptbanken kommer i fas 2.
+4. **Lugn:** andning 4–6, fysiologisk suck, ångest-SOS, Nattläge för valpturerna, kvällsrutin och 3 bra saker
+5. **Framsteg:** vikt (snitt för 7 dagar), sömn, veckosammanfattning, styrka och checklistan Hälsokoll
 
 ---
 
 ## 5. Teknik och verktyg
 
-### Vem gör vad
-
 | Verktyg | Roll |
 |---|---|
-| **Claude Code (här)** | Bygger appen i ditt GitHub-repo, skriver allt innehåll (program, recept, KBT-moduler) och publicerar den. |
-| **Claude Project** | Din personliga coach redan i dag. Lägg in hälsoprofilen och den här planen som projektkunskap, och prata med den om mat, träning och veckans utvärdering. Ingen kod behövs. |
-| **Lovable** | Ett alternativ för att bygga appen, om du hellre vill klicka och ändra designen själv. |
-| **Antigravity** | Senare, för tyngre utveckling på din egen dator, till exempel om appen ska hämta data från Google Health. |
+| **Lovable** | Bygger appen. Du ser den direkt och kan ändra själv i editorn. |
+| **Claude (här)** | Planen, innehållet (program, recept, moduler), prompter till Lovable och granskning av resultatet. |
+| **Claude Project** | Din coach i vardagen. Lägg in profilen och den här planen som projektkunskap. |
+| **Antigravity** | Senare, om appen ska hämta data från klockan via Health Connect. |
 
-### Teknisk grund
-- **Webbapp på hemskärmen (PWA):** fungerar på både iPhone och Android, utan App Store.
-- **React, TypeScript och Tailwind:** byggd för mobilen först, på svenska, med lugn design i mörkt och ljust läge.
-- **Data i Supabase:** inloggning bara för dig och en databas med radnivåsäkerhet, så att allt synkas mellan mobil och dator. Hälsodata är känsliga: ingen delning, ingen reklam, och du kan exportera allt när du vill.
-- **Innehållet** (övningar, recept, moduler) ligger i strukturerade filer så att det är lätt att uppdatera.
-- **AI-coach i appen (fas 3):** Claude via en säker serverfunktion, med din profil som underlag, till exempel för veckosammanfattningar och förslag.
-- **Data från klockan (fas 3):** först fyller du i 2–3 siffror själv. Automatisk import från Google Health/Fitbit utvärderas senare.
+**Lovable-projektet**
+- Editor: https://lovable.dev/projects/2e27efda-3720-4b66-9c7f-5e6c9f673b2f
+- Preview: https://id-preview--2e27efda-3720-4b66-9c7f-5e6c9f673b2f.lovable.app
 
-### Datamodell (utkast)
-- `profile`: mål, vikt, utrustning och inställningar
-- `daily_log`: datum, sömn, vikt, humör, ångest, energi och checklista
-- `workout` / `workout_set`: pass, övning, set, reps och vikt
-- `measurement`: midja, vilopuls, HRV och blodtryck
-- `lab_result`: markör, värde, enhet och datum
-- `journal_entry`: tre bra saker, oroskvart och reflektion
-- `craving_log`: tid, situation, känsla och vad du gjorde
+**Teknik**
+- **Installation:** webbapp (PWA) som du installerar via Chrome på din Pixel, med "Lägg till på startskärmen".
+- **Lagring:** först lagras data lokalt i telefonen. I fas 2 kopplar vi på Lovable Cloud med inloggning så att allt synkas och säkerhetskopieras.
+- **Export:** du kan alltid exportera all data.
 
 ---
 
@@ -294,28 +263,23 @@ Dessutom finns:
 
 | Fas | När | Innehåll |
 |---|---|---|
-| **0: Start** | Denna vecka | Svara på frågorna nedan, boka hälsokontroll, starta ett Claude Project som coach, köp eventuellt en 16 kg-kettlebell |
-| **1: MVP** | Vecka 1–2 | Idag, Träna (med loggning och progression), Lugn (andning, kvällsrutin och SOS) och Framsteg (vikt och sömn). Går att installera på mobilen. |
-| **2: Hela vardagen** | Vecka 3–6 | Mat (recept, veckomeny, inköpslista och sötsugslogg), KBT-moduler, hälsokontroller och kunskapsbank |
-| **3: Smart** | Vecka 7 och framåt | AI-coach, veckorapport, påminnelser och import av data från klockan |
+| **0: Start** | Denna vecka | Läs Journalen, boka vårdcentralen, kom överens med din sambo om valpnätterna, köp eventuellt en 16 kg-kettlebell |
+| **1: Första version** | Nu | Idag, Lugn (med Nattläge och SOS), Träna, en första version av Mat och Framsteg med Hälsokoll |
+| **2: Hela vardagen** | Vecka 2–4 | Lovable Cloud med synk, receptbank och veckomeny för slow cooker med inköpslista, KBT-moduler, pulsgränsen från läkaren |
+| **3: Smart** | Vecka 5 och framåt | AI-coach (Claude), veckorapport, påminnelser, eventuellt data från klockan |
 
 ### Mål för de första 12 veckorna (till mitten av mars 2027)
-- **Sömn:** snitt minst 6 t 45 min, på väg mot 7 t eller mer
+- **Vården:** besöket är gjort, pulsgränsen är känd och blodproverna är tagna
+- **Sömn:** snitt minst 6 t 45 min, och valpen ute högst 1 gång per natt
 - **Vikt:** 5–6 kg lättare (veckosnitt)
-- **Styrka:** 30 genomförda styrkepass och golvpress med 12 kg (eller 16 kg), 4 × 10
-- **Kost:** frukt- och grönsaksmålet nått 5 av 7 dagar, och sött en planerad gång i veckan
-- **Lugn:** 10 minuter om dagen, minst 5 dagar i veckan
-- **Hälsa:** baslinjeprover och blodtryck tagna
-- **Fötter:** mindre ont i hälen
+- **Styrka:** 30 pass
+- **Mat:** energidrycken är utfasad, köket stängt efter middagen 5 av 7 kvällar och godis en planerad gång i veckan
+- **Lugn:** 5 min eller mer, minst 5 dagar i veckan
 
 ---
 
-## 7. Öppna frågor (för att göra planen personlig)
-1. **Telefon:** iPhone eller Android?
-2. **Bygge:** Ska jag bygga appen här med Claude Code (rekommenderat), eller vill du köra Lovable?
-3. **Vardag:** Vilka arbetstider har du, och när på dagen kan du träna? Hur mycket tid om dagen är realistiskt?
-4. **Mat:** Har du allergier, eller saker du inte äter? Vem lagar maten hemma, och tar du med matlåda? När och var kommer sötsuget oftast?
-5. **Vanor:** Alkohol, snus eller tobak, och kaffe (hur mycket och hur sent på dagen)?
-6. **Hälsa:** Har du tagit blodprover eller mätt blodtrycket det senaste året? Finns det hjärt- och kärlsjukdom eller diabetes i släkten?
-7. **Sömn:** Vilka tider lägger du dig och går upp? Snarkar du?
-8. **Ångesten:** När kommer den mest, till exempel på kvällen i sängen? Vad gör du när den kommer i dag? Har du pratat med vården om den?
+## 7. Öppna frågor
+1. **Bilden på ditt schema kom inte med.** Skicka den igen, eller skriv ungefär hur en vanlig dag ser ut.
+2. **Mejeri:** Äter du mejeriprodukter (kvarg, keso, yoghurt, ost)? Planen förutsätter ja.
+3. **Klocka:** Vilken klocka har du, Pixel Watch eller Fitbit?
+4. **Energidrycken:** Är den med eller utan socker?
