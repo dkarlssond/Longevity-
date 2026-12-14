@@ -69,11 +69,11 @@ Schemat för november följer en rytm på två veckor:
 
 **Stallet (Lollan och Kygo)**
 - Stallet sköts varje dag. Jobbar du sent görs stallet på morgonen. Jobbar du tidigt görs det på kvällen.
-- Förslag på mockschema:
+- Mockschemat gäller två hagar. Ni har ett hagpass varje dag:
 
 | | Mån | Tis | Ons | Tor | Fre | Lör | Sön |
 |---|---|---|---|---|---|---|---|
-| Ert stallpass | Kygo | Lollan | Kygo | Lollan | Kygo | Lollan | Kygo jämn vecka, Lollan udda vecka |
+| Ert hagpass | Kygos hage | Lollans hage | Kygos hage | Lollans hage | Kygos hage | Lollans hage | Kygos hage jämn vecka, Lollans hage udda vecka |
 
 - **En morgon med sent pass:**
   - Väckning 07:00 och hundarna.
@@ -347,11 +347,12 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 ---
 
 ## 7. Öppna frågor
-1. **Mockschemat:** Har jag förstått rätt att era dagar är de som står Kygo eller Lollan (Kygo mån/ons/fre, Lollan tis/tor/lör, söndag varannan vecka)?
+Inga öppna frågor just nu.
 
 **Besvarat:**
 - Skiftschemat: tidig vecka och sen vecka (se 1b).
 - Hästarna: stallet görs på morgonen när du jobbar sent och på kvällen när du jobbar tidigt.
+- Mockschemat gäller två hagar, och båda listorna gäller.
 - Du äter mejeri.
 - Du har en Pixel Watch 2.
 - Energidrycken är sockerfri.
