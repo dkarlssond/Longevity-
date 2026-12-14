@@ -175,7 +175,7 @@ Allt nedan följer samma regler som i dag:
 
 ## 6. Förslag till appen (nästa runda i Lovable)
 
-*Status: skickat till Lovable den 14 december 2026 som runda 6. Bygget pågår.*
+*Status: byggt i Lovable (runda 6) och publicerat den 14 december 2026. Alla 51 tester gick igenom.*
 
 1. **Dagens checklista:** lägg till "Balans vid tandborstningen", som inte tar någon extra tid, och "Mellanrumsborste".
 2. **Rörlighet 5 min:** en guidad rutin med timer, 6 övningar och en enkel bild eller text för varje. Räknas mot målet 2 gånger i veckan.
