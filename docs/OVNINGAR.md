@@ -854,7 +854,7 @@ Varje guide har samma upplägg: **Start → Steg → Andning → Vanliga misstag
 **Start:** Stå vid handfatet med handen nära kanten. Skor eller tofflor på om fotsulan är öm.
 
 1. Lyft ena foten en bit från golvet.
-2. Stå 1 minut medan du borstar. Byt ben halvvägs.
+2. Stå på benet medan du borstar. Byt ben halvvägs, så blir det cirka 1 minut per ben.
 3. Tappar du balansen: sätt ner foten och fortsätt. Det är så balansen tränas.
 4. När det känns stabilt, gör det svårare ett steg i taget: blunda 5 sekunder, vrid sedan huvudet långsamt, och stå till sist på en vikt handduk.
 
@@ -868,7 +868,7 @@ Varje guide har samma upplägg: **Start → Steg → Andning → Vanliga misstag
 
 **Foten:** Skor eller tofflor på om fotsulan är öm.
 
-**Varför:** Balans försvinner om den inte används. Två minuter om dagen när du ändå står still räcker för att hålla den vid liv. [11][12][5]
+**Varför:** Balans försvinner om den inte används. Några minuter om dagen när du ändå står still räcker för att hålla den vid liv. [11][12][5]
 
 **Video:** [Sök "single leg balance exercise progression" på YouTube](https://www.youtube.com/results?search_query=single%20leg%20balance%20exercise%20progression)
 

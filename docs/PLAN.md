@@ -1,8 +1,13 @@
-# Longevity-appen – Plan v0.6
+# Longevity-appen – Plan v0.7
 
-*Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-14 med dina svar.*
+*Daniels personliga app för ett långt, starkt och lugnt liv. Uppdaterad 2026-12-15 med dina svar.*
 
 > Appen stödjer vanor och ersätter inte vården. Hälsokollen görs hemifrån och via mobilen, i din takt (se 3.6).
+
+**Ändrat i v0.7:**
+- Förra veckan i korthet överst på Framsteg: högst två saker som gick bra och en sak att fokusera på den här veckan. Fasta regler och ingen AI, så allt räknas ut i telefonen och inget skickas någonstans. Det som gick sämre nämns aldrig som ett misslyckande. Det blir veckans fokus i stället. Reglerna finns i [content/week-summary.ts](../content/week-summary.ts).
+- Städning utan att något tas bort: färre kort, samma hopfällbara rader överallt och textlänkar i stället för ikoner. Inställningar går från 8 kort till 2, Lugn får verktygen som en lista och Träna, Mat och Framsteg slår ihop eller fäller ihop det som sällan används.
+- Balansövningen säger nu samma sak överallt: cirka 1 minut per ben, morgon och kväll.
 
 **Ändrat i v0.6:**
 - Tillskott i [TILLSKOTT.md](TILLSKOTT.md) och i appen under Mat → Tillskott: B12 året runt och D-vitamin oktober–april. Omega-3 från alger först efter läkarens ja. Kreatin är valfritt. Jod via jodberikat salt, omega-6 och omega-9 via maten och järn bara efter blodprov (se 3.3).
@@ -339,11 +344,11 @@ Det är svårt att få tid på vårdcentralen, så den här vägen fungerar utan
 ## 4. Appen
 
 ### Flikarna
-1. **Idag:** fem lugna block: en rad om dagen och sängtiden, en SOS-rad, dagens checklista (Morgon, Dag och Kväll som går att fälla ihop), snabbloggning och sheets för detaljerna
+1. **Idag:** fem lugna block: en rad om dagen och sängtiden, en SOS-rad, dagens checklista (Morgon, Dag och Kväll som går att fälla ihop) och snabbloggning. Raderna länkar vidare med text, till exempel "Så gör du ›"
 2. **Träna:** passen A och B med loggning, förslag på när du ska öka, fotrehab, rörlighet och balans. Varje övning har "Så gör du" med kroppskarta, video, steg, andning och vanliga misstag
 3. **Mat:** dagens mål, vad du ska äta mer och mindre av, sötsugs-SOS, receptbanken med era favoritrecept och 5 recept att testa, och Tillskott
 4. **Lugn:** andning 4–6, fysiologisk suck, ångest-SOS, Nattläge för valpturerna, kvällsrutin och 3 bra saker
-5. **Framsteg:** veckans ringar, vikt (snitt för 7 dagar), sömn, styrka och checklistan Min hälsokoll
+5. **Framsteg:** förra veckan i korthet, veckans ringar, vikt (snitt för 7 dagar), sömn, styrka, färdighetscheck och checklistan Min hälsokoll
 
 **Utan egen flik:**
 - **Kunskap:** boken uppe till höger. Varför varje vana fungerar, med studierna (se [KUNSKAP.md](KUNSKAP.md))

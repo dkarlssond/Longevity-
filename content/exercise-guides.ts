@@ -868,7 +868,7 @@ export const exerciseGuides: ExerciseGuide[] = [
     setup: "Stå vid handfatet med handen nära kanten. Skor eller tofflor på om fotsulan är öm.",
     steps: [
       "Lyft ena foten en bit från golvet.",
-      "Stå 1 minut medan du borstar. Byt ben halvvägs.",
+      "Stå på benet medan du borstar. Byt ben halvvägs, så blir det cirka 1 minut per ben.",
       "Tappar du balansen: sätt ner foten och fortsätt. Det är så balansen tränas.",
       "När det känns stabilt, gör det svårare ett steg i taget: blunda 5 sekunder, vrid sedan huvudet långsamt, och stå till sist på en vikt handduk.",
     ],
@@ -876,7 +876,7 @@ export const exerciseGuides: ExerciseGuide[] = [
     mistakes: [{ wrong: "Du låser knät helt", fix: "Mjukt knä." }],
     easier: "Låt tårna på den lyfta foten nudda golvet.",
     footNote: "Skor eller tofflor på om fotsulan är öm.",
-    why: "Balans försvinner om den inte används. Två minuter om dagen när du ändå står still räcker för att hålla den vid liv.",
+    why: "Balans försvinner om den inte används. Några minuter om dagen när du ändå står still räcker för att hålla den vid liv.",
     pillar: "balans",
     sources: ["araujo2022", "blodgett2022", "colonemeric2024"],
     video: "single leg balance exercise progression",
